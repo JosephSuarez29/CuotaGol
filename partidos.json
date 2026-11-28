@@ -1,612 +1,11 @@
 {
- "generado": "2026-11-28T04:40+00:00",
+ "generado": "2026-11-28T18:42+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 564760,
-   "liga": "PD",
-   "fecha": "2026-11-28T13:00:00Z",
-   "local": "Real Betis",
-   "visitante": "Rayo Vallecano",
-   "forma_local": [
-    "G",
-    "P",
-    "G",
-    "E",
-    "G"
-   ],
-   "forma_visita": [
-    "E",
-    "P",
-    "G",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 55,
-     "btts": 64,
-     "gf": 1.8,
-     "gc": 1.1,
-     "rem": 16.0,
-     "rem_c": 10.8,
-     "pta": 5.5,
-     "pta_c": 3.8,
-     "esq": 5.1,
-     "esq_c": 4.3,
-     "fal": 10.8,
-     "fal_c": 13.6,
-     "tar": 2.0,
-     "tar_c": 2.8,
-     "esq_t": 9.4,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 44,
-     "o25": 43,
-     "btts": 48,
-     "gf": 0.9,
-     "gc": 1.4,
-     "rem": 11.8,
-     "rem_c": 13.4,
-     "pta": 3.6,
-     "pta_c": 4.5,
-     "esq": 4.8,
-     "esq_c": 6.0,
-     "fal": 14.3,
-     "fal_c": 11.0,
-     "tar": 3.0,
-     "tar_c": 2.2,
-     "esq_t": 10.8,
-     "n_x": 44
-    }
-   },
-   "modelo": {
-    "lam_l": 1.62,
-    "lam_v": 0.91,
-    "p1": 54,
-    "px": 25,
-    "p2": 21,
-    "o15": 72,
-    "o25": 46,
-    "o35": 25,
-    "btts": 48,
-    "pc0_l": 40,
-    "pc0_v": 20
-   },
-   "h2h": {
-    "todos": {
-     "vl": 5,
-     "e": 6,
-     "vv": 1,
-     "gl": 17,
-     "gv": 12,
-     "o15": 10,
-     "o25": 4,
-     "o35": 3,
-     "btts": 8,
-     "pc0_l": 3,
-     "pc0_v": 2,
-     "n": 12
-    },
-    "ult5": {
-     "vl": 0,
-     "e": 4,
-     "vv": 1,
-     "gl": 4,
-     "gv": 6,
-     "o15": 4,
-     "o25": 1,
-     "o35": 1,
-     "btts": 3,
-     "pc0_l": 1,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "id": 560652,
-   "liga": "PL",
-   "fecha": "2026-11-28T15:00:00Z",
-   "local": "Leeds United",
-   "visitante": "Coventry City",
-   "forma_local": [
-    "E",
-    "E",
-    "P",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 24,
-     "o25": 50,
-     "btts": 54,
-     "gf": 1.5,
-     "gc": 1.0,
-     "rem": 14.2,
-     "rem_c": 11.2,
-     "pta": 4.2,
-     "pta_c": 3.7,
-     "esq": 5.3,
-     "esq_c": 4.2,
-     "fal": 10.1,
-     "fal_c": 11.7,
-     "tar": 1.5,
-     "tar_c": 2.1,
-     "esq_t": 9.5,
-     "n_x": 24
-    },
-    "visita": {
-     "n": 5,
-     "o25": 60,
-     "btts": 40,
-     "gf": 0.6,
-     "gc": 2.0,
-     "rem": 10.6,
-     "rem_c": 18.0,
-     "pta": 2.4,
-     "pta_c": 5.0,
-     "esq": 3.0,
-     "esq_c": 4.8,
-     "fal": 12.0,
-     "fal_c": 10.8,
-     "tar": 1.4,
-     "tar_c": 1.2,
-     "esq_t": 7.8,
-     "n_x": 5
-    }
-   },
-   "modelo": {
-    "lam_l": 1.66,
-    "lam_v": 0.89,
-    "p1": 56,
-    "px": 24,
-    "p2": 20,
-    "o15": 72,
-    "o25": 47,
-    "o35": 25,
-    "btts": 48,
-    "pc0_l": 41,
-    "pc0_v": 19
-   },
-   "h2h": null
-  },
-  {
-   "id": 560655,
-   "liga": "PL",
-   "fecha": "2026-11-28T15:00:00Z",
-   "local": "Man United",
-   "visitante": "Brentford",
-   "forma_local": [
-    "P",
-    "G",
-    "E",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "G",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 56,
-     "btts": 53,
-     "gf": 1.7,
-     "gc": 1.5,
-     "rem": 16.9,
-     "rem_c": 10.3,
-     "pta": 5.9,
-     "pta_c": 3.7,
-     "esq": 5.5,
-     "esq_c": 4.1,
-     "fal": 11.1,
-     "fal_c": 11.0,
-     "tar": 2.0,
-     "tar_c": 2.3,
-     "esq_t": 9.6,
-     "n_x": 43
-    },
-    "visita": {
-     "n": 43,
-     "o25": 51,
-     "btts": 56,
-     "gf": 1.3,
-     "gc": 1.4,
-     "rem": 10.1,
-     "rem_c": 16.2,
-     "pta": 3.8,
-     "pta_c": 5.3,
-     "esq": 4.5,
-     "esq_c": 6.5,
-     "fal": 10.5,
-     "fal_c": 9.0,
-     "tar": 2.0,
-     "tar_c": 1.9,
-     "esq_t": 11.0,
-     "n_x": 43
-    }
-   },
-   "modelo": {
-    "lam_l": 1.55,
-    "lam_v": 1.39,
-    "p1": 41,
-    "px": 25,
-    "p2": 34,
-    "o15": 79,
-    "o25": 56,
-    "o35": 34,
-    "btts": 59,
-    "pc0_l": 25,
-    "pc0_v": 21
-   },
-   "h2h": {
-    "todos": {
-     "vl": 6,
-     "e": 1,
-     "vv": 3,
-     "gl": 18,
-     "gv": 16,
-     "o15": 9,
-     "o25": 8,
-     "o35": 4,
-     "btts": 7,
-     "pc0_l": 2,
-     "pc0_v": 1,
-     "n": 10
-    },
-    "ult5": {
-     "vl": 2,
-     "e": 1,
-     "vv": 2,
-     "gl": 9,
-     "gv": 10,
-     "o15": 5,
-     "o25": 4,
-     "o35": 2,
-     "btts": 5,
-     "pc0_l": 0,
-     "pc0_v": 0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "id": 564767,
-   "liga": "PD",
-   "fecha": "2026-11-28T15:15:00Z",
-   "local": "Málaga",
-   "visitante": "Athletic",
-   "forma_local": [
-    "P",
-    "E",
-    "P",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "G",
-    "E",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 6,
-     "o25": 50,
-     "btts": 83,
-     "gf": 1.0,
-     "gc": 2.0,
-     "rem": 12.7,
-     "rem_c": 14.0,
-     "pta": 4.5,
-     "pta_c": 5.7,
-     "esq": 5.8,
-     "esq_c": 4.3,
-     "fal": 11.5,
-     "fal_c": 10.3,
-     "tar": 2.7,
-     "tar_c": 2.5,
-     "esq_t": 10.2,
-     "n_x": 6
-    },
-    "visita": {
-     "n": 43,
-     "o25": 42,
-     "btts": 51,
-     "gf": 1.1,
-     "gc": 1.4,
-     "rem": 12.0,
-     "rem_c": 11.4,
-     "pta": 3.7,
-     "pta_c": 4.5,
-     "esq": 5.2,
-     "esq_c": 4.5,
-     "fal": 12.9,
-     "fal_c": 11.2,
-     "tar": 1.9,
-     "tar_c": 2.0,
-     "esq_t": 9.7,
-     "n_x": 43
-    }
-   },
-   "modelo": {
-    "lam_l": 1.22,
-    "lam_v": 1.4,
-    "p1": 33,
-    "px": 26,
-    "p2": 41,
-    "o15": 74,
-    "o25": 49,
-    "o35": 27,
-    "btts": 53,
-    "pc0_l": 25,
-    "pc0_v": 30
-   },
-   "h2h": {
-    "todos": {
-     "vl": 0,
-     "e": 1,
-     "vv": 1,
-     "gl": 4,
-     "gv": 5,
-     "o15": 2,
-     "o25": 2,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 0,
-     "pc0_v": 0,
-     "n": 2
-    },
-    "ult5": {
-     "vl": 0,
-     "e": 1,
-     "vv": 1,
-     "gl": 4,
-     "gv": 5,
-     "o15": 2,
-     "o25": 2,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 0,
-     "pc0_v": 0,
-     "n": 2
-    }
-   }
-  },
-  {
-   "id": 560653,
-   "liga": "PL",
-   "fecha": "2026-11-28T17:30:00Z",
-   "local": "Ipswich Town",
-   "visitante": "Aston Villa",
-   "forma_local": [
-    "P",
-    "E",
-    "E",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "P",
-    "E",
-    "E",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 24,
-     "o25": 54,
-     "btts": 58,
-     "gf": 0.8,
-     "gc": 2.1,
-     "rem": 10.8,
-     "rem_c": 14.2,
-     "pta": 3.6,
-     "pta_c": 5.5,
-     "esq": 3.7,
-     "esq_c": 5.7,
-     "fal": 9.8,
-     "fal_c": 12.0,
-     "tar": 1.7,
-     "tar_c": 1.9,
-     "esq_t": 9.4,
-     "n_x": 24
-    },
-    "visita": {
-     "n": 43,
-     "o25": 58,
-     "btts": 53,
-     "gf": 1.3,
-     "gc": 1.6,
-     "rem": 11.0,
-     "rem_c": 14.8,
-     "pta": 3.7,
-     "pta_c": 4.9,
-     "esq": 4.6,
-     "esq_c": 5.4,
-     "fal": 10.4,
-     "fal_c": 13.2,
-     "tar": 1.9,
-     "tar_c": 2.2,
-     "esq_t": 10.0,
-     "n_x": 43
-    }
-   },
-   "modelo": {
-    "lam_l": 1.07,
-    "lam_v": 1.88,
-    "p1": 21,
-    "px": 23,
-    "p2": 56,
-    "o15": 79,
-    "o25": 57,
-    "o35": 34,
-    "btts": 56,
-    "pc0_l": 15,
-    "pc0_v": 34
-   },
-   "h2h": {
-    "todos": {
-     "vl": 0,
-     "e": 2,
-     "vv": 0,
-     "gl": 3,
-     "gv": 3,
-     "o15": 2,
-     "o25": 1,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 0,
-     "pc0_v": 0,
-     "n": 2
-    },
-    "ult5": {
-     "vl": 0,
-     "e": 2,
-     "vv": 0,
-     "gl": 3,
-     "gv": 3,
-     "o15": 2,
-     "o25": 1,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 0,
-     "pc0_v": 0,
-     "n": 2
-    }
-   }
-  },
-  {
-   "id": 564759,
-   "liga": "PD",
-   "fecha": "2026-11-28T17:30:00Z",
-   "local": "Elche",
-   "visitante": "Atleti",
-   "forma_local": [
-    "E",
-    "G",
-    "P",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "P",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 25,
-     "o25": 52,
-     "btts": 52,
-     "gf": 1.4,
-     "gc": 1.3,
-     "rem": 13.4,
-     "rem_c": 12.7,
-     "pta": 4.4,
-     "pta_c": 4.4,
-     "esq": 4.9,
-     "esq_c": 3.7,
-     "fal": 13.4,
-     "fal_c": 13.8,
-     "tar": 2.2,
-     "tar_c": 2.2,
-     "esq_t": 8.6,
-     "n_x": 25
-    },
-    "visita": {
-     "n": 45,
-     "o25": 47,
-     "btts": 47,
-     "gf": 1.4,
-     "gc": 1.0,
-     "rem": 11.3,
-     "rem_c": 12.7,
-     "pta": 4.2,
-     "pta_c": 3.9,
-     "esq": 4.9,
-     "esq_c": 4.4,
-     "fal": 11.4,
-     "fal_c": 10.8,
-     "tar": 2.1,
-     "tar_c": 1.7,
-     "esq_t": 9.3,
-     "n_x": 45
-    }
-   },
-   "modelo": {
-    "lam_l": 1.04,
-    "lam_v": 1.49,
-    "p1": 27,
-    "px": 26,
-    "p2": 47,
-    "o15": 72,
-    "o25": 46,
-    "o35": 25,
-    "btts": 50,
-    "pc0_l": 23,
-    "pc0_v": 35
-   },
-   "h2h": {
-    "todos": {
-     "vl": 2,
-     "e": 1,
-     "vv": 5,
-     "gl": 6,
-     "gv": 12,
-     "o15": 5,
-     "o25": 2,
-     "o35": 2,
-     "btts": 3,
-     "pc0_l": 1,
-     "pc0_v": 4,
-     "n": 8
-    },
-    "ult5": {
-     "vl": 2,
-     "e": 1,
-     "vv": 2,
-     "gl": 5,
-     "gv": 7,
-     "o15": 4,
-     "o25": 1,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 1,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 564762,
    "liga": "PD",
@@ -880,7 +279,7 @@
    },
    "modelo": {
     "lam_l": 1.4,
-    "lam_v": 0.93,
+    "lam_v": 0.92,
     "p1": 48,
     "px": 27,
     "p2": 25,
@@ -1711,7 +1110,7 @@
    },
    "modelo": {
     "lam_l": 1.7,
-    "lam_v": 1.41,
+    "lam_v": 1.4,
     "p1": 45,
     "px": 23,
     "p2": 32,
@@ -1719,7 +1118,7 @@
     "o25": 60,
     "o35": 38,
     "btts": 62,
-    "pc0_l": 24,
+    "pc0_l": 25,
     "pc0_v": 18
    },
    "h2h": {
@@ -1866,10 +1265,10 @@
    "visitante": "Ipswich Town",
    "forma_local": [
     "P",
-    "P",
     "G",
     "P",
-    "G"
+    "G",
+    "P"
    ],
    "forma_visita": [
     "P",
@@ -2285,8 +1684,8 @@
     "lam_l": 1.67,
     "lam_v": 1.2,
     "p1": 48,
-    "px": 24,
-    "p2": 28,
+    "px": 25,
+    "p2": 27,
     "o15": 78,
     "o25": 55,
     "o35": 32,
@@ -2340,8 +1739,8 @@
    ],
    "forma_visita": [
     "E",
-    "E",
     "P",
+    "G",
     "G",
     "G"
    ],
@@ -2542,10 +1941,10 @@
    "local": "Brentford",
    "visitante": "Arsenal",
    "forma_local": [
-    "P",
     "E",
     "G",
     "P",
+    "G",
     "G"
    ],
    "forma_visita": [
@@ -2654,11 +2053,11 @@
     "E"
    ],
    "forma_visita": [
-    "P",
     "G",
     "E",
     "P",
-    "E"
+    "E",
+    "P"
    ],
    "cruces": [],
    "resumen": {
@@ -3131,7 +2530,7 @@
     "o25": 39,
     "o35": 19,
     "btts": 45,
-    "pc0_l": 36,
+    "pc0_l": 37,
     "pc0_v": 29
    },
    "h2h": {
@@ -3164,9 +2563,1100 @@
      "n": 5
     }
    }
+  },
+  {
+   "id": 560676,
+   "liga": "PL",
+   "fecha": "2026-12-05T12:30:00Z",
+   "local": "Chelsea",
+   "visitante": "Liverpool",
+   "forma_local": [
+    "P",
+    "G",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "cruces": [
+    {
+     "mercado": "btts",
+     "titulo": "Ambos anotan",
+     "nivel": "moderado",
+     "local_pct": 61,
+     "local_n": 44,
+     "visita_pct": 63,
+     "visita_n": 43
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 59,
+     "btts": 61,
+     "gf": 1.7,
+     "gc": 1.2,
+     "rem": 16.0,
+     "rem_c": 10.7,
+     "pta": 5.5,
+     "pta_c": 4.0,
+     "esq": 6.4,
+     "esq_c": 3.9,
+     "fal": 10.7,
+     "fal_c": 12.3,
+     "tar": 2.2,
+     "tar_c": 2.5,
+     "esq_t": 10.4,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 43,
+     "o25": 67,
+     "btts": 63,
+     "gf": 1.9,
+     "gc": 1.4,
+     "rem": 15.9,
+     "rem_c": 11.6,
+     "pta": 5.3,
+     "pta_c": 4.3,
+     "esq": 6.3,
+     "esq_c": 3.6,
+     "fal": 11.1,
+     "fal_c": 10.0,
+     "tar": 1.9,
+     "tar_c": 2.0,
+     "esq_t": 9.9,
+     "n_x": 43
+    }
+   },
+   "modelo": {
+    "lam_l": 1.59,
+    "lam_v": 1.75,
+    "p1": 35,
+    "px": 23,
+    "p2": 42,
+    "o15": 85,
+    "o25": 65,
+    "o35": 43,
+    "btts": 66,
+    "pc0_l": 17,
+    "pc0_v": 20
+   },
+   "h2h": {
+    "todos": {
+     "vl": 4,
+     "e": 8,
+     "vv": 6,
+     "gl": 20,
+     "gv": 26,
+     "o15": 14,
+     "o25": 7,
+     "o35": 4,
+     "btts": 12,
+     "pc0_l": 4,
+     "pc0_v": 4,
+     "n": 18
+    },
+    "ult5": {
+     "vl": 2,
+     "e": 1,
+     "vv": 2,
+     "gl": 8,
+     "gv": 9,
+     "o15": 5,
+     "o25": 4,
+     "o35": 2,
+     "btts": 5,
+     "pc0_l": 0,
+     "pc0_v": 0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "id": 564772,
+   "liga": "PD",
+   "fecha": "2026-12-05T13:00:00Z",
+   "local": "Santander",
+   "visitante": "Deportivo",
+   "forma_local": [
+    "G",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "E",
+    "P",
+    "G",
+    "E",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 7,
+     "o25": 100,
+     "btts": 86,
+     "gf": 2.0,
+     "gc": 1.9,
+     "rem": 15.1,
+     "rem_c": 17.1,
+     "pta": 6.0,
+     "pta_c": 5.6,
+     "esq": 6.1,
+     "esq_c": 7.6,
+     "fal": 13.1,
+     "fal_c": 13.6,
+     "tar": 2.3,
+     "tar_c": 2.4,
+     "esq_t": 13.7,
+     "n_x": 7
+    },
+    "visita": {
+     "n": 7,
+     "o25": 43,
+     "btts": 71,
+     "gf": 1.1,
+     "gc": 1.6,
+     "rem": 10.3,
+     "rem_c": 15.6,
+     "pta": 3.6,
+     "pta_c": 4.4,
+     "esq": 4.7,
+     "esq_c": 6.3,
+     "fal": 11.3,
+     "fal_c": 14.6,
+     "tar": 2.7,
+     "tar_c": 2.7,
+     "esq_t": 11.0,
+     "n_x": 7
+    }
+   },
+   "modelo": {
+    "lam_l": 1.74,
+    "lam_v": 1.44,
+    "p1": 45,
+    "px": 23,
+    "p2": 32,
+    "o15": 83,
+    "o25": 62,
+    "o35": 39,
+    "btts": 63,
+    "pc0_l": 24,
+    "pc0_v": 18
+   },
+   "h2h": null
+  },
+  {
+   "id": 560673,
+   "liga": "PL",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Man United",
+   "visitante": "Coventry City",
+   "forma_local": [
+    "G",
+    "E",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "G",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 57,
+     "btts": 52,
+     "gf": 1.6,
+     "gc": 1.5,
+     "rem": 16.9,
+     "rem_c": 10.3,
+     "pta": 5.9,
+     "pta_c": 3.7,
+     "esq": 5.5,
+     "esq_c": 4.1,
+     "fal": 11.1,
+     "fal_c": 11.0,
+     "tar": 2.0,
+     "tar_c": 2.3,
+     "esq_t": 9.6,
+     "n_x": 43
+    },
+    "visita": {
+     "n": 6,
+     "o25": 67,
+     "btts": 33,
+     "gf": 0.5,
+     "gc": 2.2,
+     "rem": 10.6,
+     "rem_c": 18.0,
+     "pta": 2.4,
+     "pta_c": 5.0,
+     "esq": 3.0,
+     "esq_c": 4.8,
+     "fal": 12.0,
+     "fal_c": 10.8,
+     "tar": 1.4,
+     "tar_c": 1.2,
+     "esq_t": 7.8,
+     "n_x": 5
+    }
+   },
+   "modelo": {
+    "lam_l": 1.87,
+    "lam_v": 1.14,
+    "p1": 54,
+    "px": 23,
+    "p2": 23,
+    "o15": 80,
+    "o25": 58,
+    "o35": 35,
+    "btts": 58,
+    "pc0_l": 32,
+    "pc0_v": 15
+   },
+   "h2h": null
+  },
+  {
+   "id": 560674,
+   "liga": "PL",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Leeds United",
+   "visitante": "Ipswich Town",
+   "forma_local": [
+    "E",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "E",
+    "E",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 25,
+     "o25": 52,
+     "btts": 52,
+     "gf": 1.6,
+     "gc": 1.0,
+     "rem": 14.2,
+     "rem_c": 11.2,
+     "pta": 4.2,
+     "pta_c": 3.7,
+     "esq": 5.3,
+     "esq_c": 4.2,
+     "fal": 10.1,
+     "fal_c": 11.7,
+     "tar": 1.5,
+     "tar_c": 2.1,
+     "esq_t": 9.5,
+     "n_x": 24
+    },
+    "visita": {
+     "n": 25,
+     "o25": 64,
+     "btts": 68,
+     "gf": 1.2,
+     "gc": 2.1,
+     "rem": 9.4,
+     "rem_c": 17.7,
+     "pta": 3.3,
+     "pta_c": 5.8,
+     "esq": 3.6,
+     "esq_c": 7.0,
+     "fal": 12.8,
+     "fal_c": 10.0,
+     "tar": 2.5,
+     "tar_c": 1.7,
+     "esq_t": 10.6,
+     "n_x": 25
+    }
+   },
+   "modelo": {
+    "lam_l": 1.98,
+    "lam_v": 1.02,
+    "p1": 60,
+    "px": 21,
+    "p2": 19,
+    "o15": 80,
+    "o25": 58,
+    "o35": 35,
+    "btts": 55,
+    "pc0_l": 36,
+    "pc0_v": 14
+   },
+   "h2h": null
+  },
+  {
+   "id": 560678,
+   "liga": "PL",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Bournemouth",
+   "visitante": "Hull City",
+   "forma_local": [
+    "G",
+    "G",
+    "G",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "E",
+    "E",
+    "P",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 36,
+     "btts": 50,
+     "gf": 1.4,
+     "gc": 0.9,
+     "rem": 15.7,
+     "rem_c": 10.6,
+     "pta": 5.1,
+     "pta_c": 3.2,
+     "esq": 6.0,
+     "esq_c": 4.4,
+     "fal": 12.7,
+     "fal_c": 10.8,
+     "tar": 2.2,
+     "tar_c": 2.1,
+     "esq_t": 10.4,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 5,
+     "o25": 40,
+     "btts": 40,
+     "gf": 0.8,
+     "gc": 1.2,
+     "rem": 10.8,
+     "rem_c": 14.8,
+     "pta": 2.6,
+     "pta_c": 6.2,
+     "esq": 3.8,
+     "esq_c": 7.4,
+     "fal": 11.2,
+     "fal_c": 8.2,
+     "tar": 3.6,
+     "tar_c": 1.4,
+     "esq_t": 11.2,
+     "n_x": 5
+    }
+   },
+   "modelo": {
+    "lam_l": 1.31,
+    "lam_v": 0.86,
+    "p1": 47,
+    "px": 29,
+    "p2": 24,
+    "o15": 64,
+    "o25": 37,
+    "o35": 17,
+    "btts": 42,
+    "pc0_l": 42,
+    "pc0_v": 27
+   },
+   "h2h": null
+  },
+  {
+   "id": 560679,
+   "liga": "PL",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Aston Villa",
+   "visitante": "Crystal Palace",
+   "forma_local": [
+    "E",
+    "P",
+    "E",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 57,
+     "btts": 64,
+     "gf": 1.6,
+     "gc": 1.1,
+     "rem": 14.3,
+     "rem_c": 11.1,
+     "pta": 5.0,
+     "pta_c": 3.9,
+     "esq": 6.2,
+     "esq_c": 4.1,
+     "fal": 10.5,
+     "fal_c": 13.5,
+     "tar": 1.6,
+     "tar_c": 2.9,
+     "esq_t": 10.4,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 44,
+     "o25": 52,
+     "btts": 50,
+     "gf": 1.2,
+     "gc": 1.5,
+     "rem": 11.1,
+     "rem_c": 13.9,
+     "pta": 4.1,
+     "pta_c": 4.5,
+     "esq": 4.0,
+     "esq_c": 5.9,
+     "fal": 11.0,
+     "fal_c": 9.5,
+     "tar": 2.0,
+     "tar_c": 1.4,
+     "esq_t": 10.0,
+     "n_x": 44
+    }
+   },
+   "modelo": {
+    "lam_l": 1.61,
+    "lam_v": 1.09,
+    "p1": 49,
+    "px": 25,
+    "p2": 26,
+    "o15": 75,
+    "o25": 51,
+    "o35": 29,
+    "btts": 53,
+    "pc0_l": 34,
+    "pc0_v": 20
+   },
+   "h2h": {
+    "todos": {
+     "vl": 5,
+     "e": 3,
+     "vv": 6,
+     "gl": 18,
+     "gv": 24,
+     "o15": 11,
+     "o25": 9,
+     "o35": 6,
+     "btts": 7,
+     "pc0_l": 4,
+     "pc0_v": 4,
+     "n": 14
+    },
+    "ult5": {
+     "vl": 0,
+     "e": 2,
+     "vv": 3,
+     "gl": 3,
+     "gv": 14,
+     "o15": 4,
+     "o25": 4,
+     "o35": 3,
+     "btts": 2,
+     "pc0_l": 1,
+     "pc0_v": 3,
+     "n": 5
+    }
+   }
+  },
+  {
+   "id": 564777,
+   "liga": "PD",
+   "fecha": "2026-12-05T15:15:00Z",
+   "local": "Rayo Vallecano",
+   "visitante": "Levante",
+   "forma_local": [
+    "P",
+    "G",
+    "P",
+    "P",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "E",
+    "E",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 43,
+     "btts": 59,
+     "gf": 1.3,
+     "gc": 1.1,
+     "rem": 16.0,
+     "rem_c": 12.0,
+     "pta": 5.7,
+     "pta_c": 4.0,
+     "esq": 6.2,
+     "esq_c": 4.5,
+     "fal": 12.6,
+     "fal_c": 11.8,
+     "tar": 2.2,
+     "tar_c": 2.1,
+     "esq_t": 10.6,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 26,
+     "o25": 46,
+     "btts": 46,
+     "gf": 0.9,
+     "gc": 1.6,
+     "rem": 9.7,
+     "rem_c": 16.4,
+     "pta": 3.2,
+     "pta_c": 5.6,
+     "esq": 3.2,
+     "esq_c": 6.5,
+     "fal": 11.5,
+     "fal_c": 12.3,
+     "tar": 2.0,
+     "tar_c": 2.2,
+     "esq_t": 9.6,
+     "n_x": 26
+    }
+   },
+   "modelo": {
+    "lam_l": 1.4,
+    "lam_v": 0.95,
+    "p1": 47,
+    "px": 27,
+    "p2": 26,
+    "o15": 68,
+    "o25": 42,
+    "o35": 21,
+    "btts": 46,
+    "pc0_l": 39,
+    "pc0_v": 25
+   },
+   "h2h": {
+    "todos": {
+     "vl": 2,
+     "e": 2,
+     "vv": 2,
+     "gl": 10,
+     "gv": 11,
+     "o15": 6,
+     "o25": 4,
+     "o35": 2,
+     "btts": 5,
+     "pc0_l": 1,
+     "pc0_v": 0,
+     "n": 6
+    },
+    "ult5": {
+     "vl": 1,
+     "e": 2,
+     "vv": 2,
+     "gl": 8,
+     "gv": 10,
+     "o15": 5,
+     "o25": 3,
+     "o35": 2,
+     "btts": 4,
+     "pc0_l": 1,
+     "pc0_v": 0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "id": 560680,
+   "liga": "PL",
+   "fecha": "2026-12-05T17:30:00Z",
+   "local": "Nottingham",
+   "visitante": "Brighton Hove",
+   "forma_local": [
+    "E",
+    "P",
+    "G",
+    "P",
+    "G"
+   ],
+   "forma_visita": [
+    "G",
+    "P",
+    "G",
+    "G",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 36,
+     "btts": 41,
+     "gf": 1.2,
+     "gc": 1.0,
+     "rem": 13.8,
+     "rem_c": 12.1,
+     "pta": 4.0,
+     "pta_c": 3.8,
+     "esq": 5.0,
+     "esq_c": 5.0,
+     "fal": 10.6,
+     "fal_c": 11.3,
+     "tar": 1.4,
+     "tar_c": 2.0,
+     "esq_t": 10.0,
+     "n_x": 43
+    },
+    "visita": {
+     "n": 44,
+     "o25": 55,
+     "btts": 55,
+     "gf": 1.6,
+     "gc": 1.5,
+     "rem": 12.8,
+     "rem_c": 12.9,
+     "pta": 4.7,
+     "pta_c": 4.3,
+     "esq": 4.8,
+     "esq_c": 5.2,
+     "fal": 12.1,
+     "fal_c": 9.7,
+     "tar": 2.3,
+     "tar_c": 1.7,
+     "esq_t": 10.0,
+     "n_x": 44
+    }
+   },
+   "modelo": {
+    "lam_l": 1.24,
+    "lam_v": 1.25,
+    "p1": 36,
+    "px": 27,
+    "p2": 37,
+    "o15": 71,
+    "o25": 45,
+    "o35": 24,
+    "btts": 51,
+    "pc0_l": 29,
+    "pc0_v": 29
+   },
+   "h2h": {
+    "todos": {
+     "vl": 2,
+     "e": 2,
+     "vv": 4,
+     "gl": 15,
+     "gv": 11,
+     "o15": 6,
+     "o25": 5,
+     "o35": 4,
+     "btts": 4,
+     "pc0_l": 2,
+     "pc0_v": 3,
+     "n": 8
+    },
+    "ult5": {
+     "vl": 1,
+     "e": 1,
+     "vv": 3,
+     "gl": 10,
+     "gv": 7,
+     "o15": 4,
+     "o25": 3,
+     "o35": 2,
+     "btts": 2,
+     "pc0_l": 1,
+     "pc0_v": 2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "id": 564776,
+   "liga": "PD",
+   "fecha": "2026-12-05T17:30:00Z",
+   "local": "Villarreal",
+   "visitante": "Real Sociedad",
+   "forma_local": [
+    "P",
+    "P",
+    "G",
+    "P",
+    "G"
+   ],
+   "forma_visita": [
+    "G",
+    "G",
+    "P",
+    "G",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 70,
+     "btts": 66,
+     "gf": 2.2,
+     "gc": 1.2,
+     "rem": 15.3,
+     "rem_c": 11.6,
+     "pta": 5.8,
+     "pta_c": 3.8,
+     "esq": 5.7,
+     "esq_c": 4.5,
+     "fal": 11.4,
+     "fal_c": 11.8,
+     "tar": 2.0,
+     "tar_c": 2.1,
+     "esq_t": 10.1,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 45,
+     "o25": 49,
+     "btts": 56,
+     "gf": 1.2,
+     "gc": 1.6,
+     "rem": 11.2,
+     "rem_c": 15.2,
+     "pta": 3.8,
+     "pta_c": 5.0,
+     "esq": 5.3,
+     "esq_c": 5.2,
+     "fal": 12.8,
+     "fal_c": 11.1,
+     "tar": 2.3,
+     "tar_c": 2.2,
+     "esq_t": 10.4,
+     "n_x": 45
+    }
+   },
+   "modelo": {
+    "lam_l": 2.2,
+    "lam_v": 1.19,
+    "p1": 60,
+    "px": 20,
+    "p2": 20,
+    "o15": 85,
+    "o25": 66,
+    "o35": 44,
+    "btts": 62,
+    "pc0_l": 31,
+    "pc0_v": 11
+   },
+   "h2h": {
+    "todos": {
+     "vl": 8,
+     "e": 3,
+     "vv": 7,
+     "gl": 28,
+     "gv": 26,
+     "o15": 15,
+     "o25": 12,
+     "o35": 6,
+     "btts": 12,
+     "pc0_l": 2,
+     "pc0_v": 4,
+     "n": 18
+    },
+    "ult5": {
+     "vl": 3,
+     "e": 1,
+     "vv": 1,
+     "gl": 11,
+     "gv": 7,
+     "o15": 4,
+     "o25": 4,
+     "o35": 4,
+     "btts": 4,
+     "pc0_l": 0,
+     "pc0_v": 1,
+     "n": 5
+    }
+   }
   }
  ],
  "recientes": [
+  {
+   "id": 564767,
+   "liga": "PD",
+   "fecha": "2026-11-28T15:15:00Z",
+   "local": "Málaga",
+   "visitante": "Athletic",
+   "forma_local": [
+    "P",
+    "E",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "G",
+    "E",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 50,
+     "btts": 83,
+     "gf": 1.0,
+     "gc": 2.0,
+     "rem": 12.7,
+     "rem_c": 14.0,
+     "pta": 4.5,
+     "pta_c": 5.7,
+     "esq": 5.8,
+     "esq_c": 4.3,
+     "fal": 11.5,
+     "fal_c": 10.3,
+     "tar": 2.7,
+     "tar_c": 2.5,
+     "esq_t": 10.2,
+     "n_x": 6
+    },
+    "visita": {
+     "n": 43,
+     "o25": 42,
+     "btts": 51,
+     "gf": 1.1,
+     "gc": 1.4,
+     "rem": 12.0,
+     "rem_c": 11.4,
+     "pta": 3.7,
+     "pta_c": 4.5,
+     "esq": 5.2,
+     "esq_c": 4.5,
+     "fal": 12.9,
+     "fal_c": 11.2,
+     "tar": 1.9,
+     "tar_c": 2.0,
+     "esq_t": 9.7,
+     "n_x": 43
+    }
+   },
+   "marcador": "3-4"
+  },
+  {
+   "id": 560652,
+   "liga": "PL",
+   "fecha": "2026-11-28T15:00:00Z",
+   "local": "Leeds United",
+   "visitante": "Coventry City",
+   "forma_local": [
+    "E",
+    "E",
+    "P",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "P",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 24,
+     "o25": 50,
+     "btts": 54,
+     "gf": 1.5,
+     "gc": 1.0,
+     "rem": 14.2,
+     "rem_c": 11.2,
+     "pta": 4.2,
+     "pta_c": 3.7,
+     "esq": 5.3,
+     "esq_c": 4.2,
+     "fal": 10.1,
+     "fal_c": 11.7,
+     "tar": 1.5,
+     "tar_c": 2.1,
+     "esq_t": 9.5,
+     "n_x": 24
+    },
+    "visita": {
+     "n": 5,
+     "o25": 60,
+     "btts": 40,
+     "gf": 0.6,
+     "gc": 2.0,
+     "rem": 10.6,
+     "rem_c": 18.0,
+     "pta": 2.4,
+     "pta_c": 5.0,
+     "esq": 3.0,
+     "esq_c": 4.8,
+     "fal": 12.0,
+     "fal_c": 10.8,
+     "tar": 1.4,
+     "tar_c": 1.2,
+     "esq_t": 7.8,
+     "n_x": 5
+    }
+   },
+   "marcador": "3-0"
+  },
+  {
+   "id": 560655,
+   "liga": "PL",
+   "fecha": "2026-11-28T15:00:00Z",
+   "local": "Man United",
+   "visitante": "Brentford",
+   "forma_local": [
+    "P",
+    "G",
+    "E",
+    "P",
+    "E"
+   ],
+   "forma_visita": [
+    "P",
+    "E",
+    "G",
+    "P",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 43,
+     "o25": 56,
+     "btts": 53,
+     "gf": 1.7,
+     "gc": 1.5,
+     "rem": 16.9,
+     "rem_c": 10.3,
+     "pta": 5.9,
+     "pta_c": 3.7,
+     "esq": 5.5,
+     "esq_c": 4.1,
+     "fal": 11.1,
+     "fal_c": 11.0,
+     "tar": 2.0,
+     "tar_c": 2.3,
+     "esq_t": 9.6,
+     "n_x": 43
+    },
+    "visita": {
+     "n": 43,
+     "o25": 51,
+     "btts": 56,
+     "gf": 1.3,
+     "gc": 1.4,
+     "rem": 10.1,
+     "rem_c": 16.2,
+     "pta": 3.8,
+     "pta_c": 5.3,
+     "esq": 4.5,
+     "esq_c": 6.5,
+     "fal": 10.5,
+     "fal_c": 9.0,
+     "tar": 2.0,
+     "tar_c": 1.9,
+     "esq_t": 11.0,
+     "n_x": 43
+    }
+   },
+   "marcador": "0-4"
+  },
+  {
+   "id": 564760,
+   "liga": "PD",
+   "fecha": "2026-11-28T13:00:00Z",
+   "local": "Real Betis",
+   "visitante": "Rayo Vallecano",
+   "forma_local": [
+    "G",
+    "P",
+    "G",
+    "E",
+    "G"
+   ],
+   "forma_visita": [
+    "E",
+    "P",
+    "G",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 55,
+     "btts": 64,
+     "gf": 1.8,
+     "gc": 1.1,
+     "rem": 16.0,
+     "rem_c": 10.8,
+     "pta": 5.5,
+     "pta_c": 3.8,
+     "esq": 5.1,
+     "esq_c": 4.3,
+     "fal": 10.8,
+     "fal_c": 13.6,
+     "tar": 2.0,
+     "tar_c": 2.8,
+     "esq_t": 9.4,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 44,
+     "o25": 43,
+     "btts": 48,
+     "gf": 0.9,
+     "gc": 1.4,
+     "rem": 11.8,
+     "rem_c": 13.4,
+     "pta": 3.6,
+     "pta_c": 4.5,
+     "esq": 4.8,
+     "esq_c": 6.0,
+     "fal": 14.3,
+     "fal_c": 11.0,
+     "tar": 3.0,
+     "tar_c": 2.2,
+     "esq_t": 10.8,
+     "n_x": 44
+    }
+   },
+   "marcador": "0-1"
+  },
   {
    "id": 560658,
    "liga": "PL",
@@ -4574,657 +5064,6 @@
     }
    },
    "marcador": "2-1"
-  },
-  {
-   "id": 560651,
-   "liga": "PL",
-   "fecha": "2026-11-21T17:30:00Z",
-   "local": "Newcastle",
-   "visitante": "Arsenal",
-   "forma_local": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "E",
-    "G",
-    "G",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 70,
-     "btts": 60,
-     "gf": 1.9,
-     "gc": 1.3,
-     "rem": 14.7,
-     "rem_c": 13.1,
-     "pta": 5.0,
-     "pta_c": 4.5,
-     "esq": 6.2,
-     "esq_c": 5.1,
-     "fal": 11.4,
-     "fal_c": 12.7,
-     "tar": 2.0,
-     "tar_c": 3.0,
-     "esq_t": 11.3,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 43,
-     "o25": 40,
-     "btts": 49,
-     "gf": 1.6,
-     "gc": 0.8,
-     "rem": 12.5,
-     "rem_c": 10.5,
-     "pta": 4.3,
-     "pta_c": 3.2,
-     "esq": 5.4,
-     "esq_c": 3.9,
-     "fal": 10.6,
-     "fal_c": 11.5,
-     "tar": 1.8,
-     "tar_c": 2.1,
-     "esq_t": 9.3,
-     "n_x": 44
-    }
-   },
-   "marcador": "2-2"
-  },
-  {
-   "id": 564756,
-   "liga": "PD",
-   "fecha": "2026-11-21T17:30:00Z",
-   "local": "Sevilla FC",
-   "visitante": "Real Betis",
-   "forma_local": [
-    "E",
-    "P",
-    "G",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "G",
-    "E",
-    "G",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 41,
-     "btts": 55,
-     "gf": 1.1,
-     "gc": 1.2,
-     "rem": 13.2,
-     "rem_c": 10.0,
-     "pta": 4.1,
-     "pta_c": 3.4,
-     "esq": 4.8,
-     "esq_c": 3.7,
-     "fal": 14.3,
-     "fal_c": 13.1,
-     "tar": 3.0,
-     "tar_c": 2.7,
-     "esq_t": 8.5,
-     "n_x": 45
-    },
-    "visita": {
-     "n": 44,
-     "o25": 50,
-     "btts": 70,
-     "gf": 1.3,
-     "gc": 1.5,
-     "rem": 12.8,
-     "rem_c": 13.5,
-     "pta": 4.6,
-     "pta_c": 4.9,
-     "esq": 4.7,
-     "esq_c": 5.5,
-     "fal": 10.9,
-     "fal_c": 13.5,
-     "tar": 1.8,
-     "tar_c": 2.3,
-     "esq_t": 10.2,
-     "n_x": 45
-    }
-   },
-   "marcador": "1-1"
-  },
-  {
-   "id": 564751,
-   "liga": "PD",
-   "fecha": "2026-11-21T15:15:00Z",
-   "local": "Rayo Vallecano",
-   "visitante": "Valencia",
-   "forma_local": [
-    "E",
-    "E",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "E",
-    "P",
-    "G",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 44,
-     "btts": 60,
-     "gf": 1.3,
-     "gc": 1.1,
-     "rem": 16.0,
-     "rem_c": 12.0,
-     "pta": 5.7,
-     "pta_c": 4.0,
-     "esq": 6.2,
-     "esq_c": 4.5,
-     "fal": 12.6,
-     "fal_c": 11.8,
-     "tar": 2.2,
-     "tar_c": 2.1,
-     "esq_t": 10.6,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 43,
-     "o25": 44,
-     "btts": 56,
-     "gf": 1.0,
-     "gc": 1.7,
-     "rem": 9.2,
-     "rem_c": 13.5,
-     "pta": 2.7,
-     "pta_c": 4.8,
-     "esq": 4.0,
-     "esq_c": 5.7,
-     "fal": 11.5,
-     "fal_c": 11.5,
-     "tar": 2.0,
-     "tar_c": 1.7,
-     "esq_t": 9.7,
-     "n_x": 44
-    }
-   },
-   "marcador": "0-1"
-  },
-  {
-   "id": 560642,
-   "liga": "PL",
-   "fecha": "2026-11-21T15:00:00Z",
-   "local": "Chelsea",
-   "visitante": "Leeds United",
-   "forma_local": [
-    "G",
-    "G",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "E",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 58,
-     "btts": 60,
-     "gf": 1.7,
-     "gc": 1.2,
-     "rem": 16.0,
-     "rem_c": 10.7,
-     "pta": 5.5,
-     "pta_c": 4.0,
-     "esq": 6.4,
-     "esq_c": 3.9,
-     "fal": 10.7,
-     "fal_c": 12.3,
-     "tar": 2.2,
-     "tar_c": 2.5,
-     "esq_t": 10.4,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 24,
-     "o25": 46,
-     "btts": 58,
-     "gf": 1.0,
-     "gc": 1.7,
-     "rem": 11.2,
-     "rem_c": 14.1,
-     "pta": 3.8,
-     "pta_c": 4.8,
-     "esq": 3.4,
-     "esq_c": 5.4,
-     "fal": 12.0,
-     "fal_c": 10.9,
-     "tar": 1.8,
-     "tar_c": 1.6,
-     "esq_t": 8.8,
-     "n_x": 25
-    }
-   },
-   "marcador": "1-4"
-  },
-  {
-   "id": 560644,
-   "liga": "PL",
-   "fecha": "2026-11-21T15:00:00Z",
-   "local": "Aston Villa",
-   "visitante": "Sunderland",
-   "forma_local": [
-    "G",
-    "G",
-    "E",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 58,
-     "btts": 65,
-     "gf": 1.7,
-     "gc": 1.1,
-     "rem": 14.3,
-     "rem_c": 11.1,
-     "pta": 5.0,
-     "pta_c": 3.9,
-     "esq": 6.2,
-     "esq_c": 4.1,
-     "fal": 10.5,
-     "fal_c": 13.5,
-     "tar": 1.6,
-     "tar_c": 2.9,
-     "esq_t": 10.4,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 24,
-     "o25": 46,
-     "btts": 54,
-     "gf": 1.0,
-     "gc": 1.7,
-     "rem": 9.4,
-     "rem_c": 16.5,
-     "pta": 3.3,
-     "pta_c": 5.1,
-     "esq": 3.4,
-     "esq_c": 5.4,
-     "fal": 11.4,
-     "fal_c": 12.0,
-     "tar": 2.2,
-     "tar_c": 1.6,
-     "esq_t": 8.8,
-     "n_x": 25
-    }
-   },
-   "marcador": "0-0"
-  },
-  {
-   "id": 560647,
-   "liga": "PL",
-   "fecha": "2026-11-21T15:00:00Z",
-   "local": "Bournemouth",
-   "visitante": "Nottingham",
-   "forma_local": [
-    "P",
-    "G",
-    "G",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 37,
-     "btts": 51,
-     "gf": 1.4,
-     "gc": 0.9,
-     "rem": 15.7,
-     "rem_c": 10.6,
-     "pta": 5.1,
-     "pta_c": 3.2,
-     "esq": 6.0,
-     "esq_c": 4.4,
-     "fal": 12.7,
-     "fal_c": 10.8,
-     "tar": 2.2,
-     "tar_c": 2.1,
-     "esq_t": 10.4,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 43,
-     "o25": 65,
-     "btts": 56,
-     "gf": 1.5,
-     "gc": 1.6,
-     "rem": 12.0,
-     "rem_c": 14.4,
-     "pta": 4.2,
-     "pta_c": 4.9,
-     "esq": 4.3,
-     "esq_c": 5.9,
-     "fal": 11.3,
-     "fal_c": 11.4,
-     "tar": 2.4,
-     "tar_c": 2.2,
-     "esq_t": 10.2,
-     "n_x": 44
-    }
-   },
-   "marcador": "2-0"
-  },
-  {
-   "id": 560648,
-   "liga": "PL",
-   "fecha": "2026-11-21T15:00:00Z",
-   "local": "Tottenham",
-   "visitante": "Ipswich Town",
-   "forma_local": [
-    "E",
-    "G",
-    "G",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "E",
-    "E",
-    "P"
-   ],
-   "cruces": [
-    {
-     "mercado": "o25",
-     "titulo": "Más de 2.5 goles",
-     "nivel": "moderado",
-     "local_pct": 65,
-     "local_n": 43,
-     "visita_pct": 67,
-     "visita_n": 24,
-     "cumplido": false
-    },
-    {
-     "mercado": "btts",
-     "titulo": "Ambos anotan",
-     "nivel": "moderado",
-     "local_pct": 67,
-     "local_n": 43,
-     "visita_pct": 71,
-     "visita_n": 24,
-     "cumplido": false
-    }
-   ],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 65,
-     "btts": 67,
-     "gf": 1.5,
-     "gc": 1.7,
-     "rem": 14.3,
-     "rem_c": 12.2,
-     "pta": 4.9,
-     "pta_c": 4.4,
-     "esq": 7.0,
-     "esq_c": 5.1,
-     "fal": 12.1,
-     "fal_c": 11.8,
-     "tar": 2.1,
-     "tar_c": 2.0,
-     "esq_t": 12.2,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 24,
-     "o25": 67,
-     "btts": 71,
-     "gf": 1.3,
-     "gc": 2.1,
-     "rem": 9.4,
-     "rem_c": 17.7,
-     "pta": 3.3,
-     "pta_c": 5.8,
-     "esq": 3.6,
-     "esq_c": 7.0,
-     "fal": 12.8,
-     "fal_c": 10.0,
-     "tar": 2.5,
-     "tar_c": 1.7,
-     "esq_t": 10.6,
-     "n_x": 25
-    }
-   },
-   "marcador": "2-0"
-  },
-  {
-   "id": 560650,
-   "liga": "PL",
-   "fecha": "2026-11-21T15:00:00Z",
-   "local": "Coventry City",
-   "visitante": "Crystal Palace",
-   "forma_local": [
-    "G",
-    "P",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "P",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 5,
-     "o25": 60,
-     "btts": 40,
-     "gf": 1.4,
-     "gc": 1.8,
-     "rem": 11.7,
-     "rem_c": 15.0,
-     "pta": 4.7,
-     "pta_c": 4.2,
-     "esq": 4.2,
-     "esq_c": 4.5,
-     "fal": 10.0,
-     "fal_c": 11.2,
-     "tar": 0.8,
-     "tar_c": 1.8,
-     "esq_t": 8.7,
-     "n_x": 6
-    },
-    "visita": {
-     "n": 43,
-     "o25": 51,
-     "btts": 49,
-     "gf": 1.2,
-     "gc": 1.5,
-     "rem": 11.1,
-     "rem_c": 13.9,
-     "pta": 4.1,
-     "pta_c": 4.5,
-     "esq": 4.0,
-     "esq_c": 5.9,
-     "fal": 11.0,
-     "fal_c": 9.5,
-     "tar": 2.0,
-     "tar_c": 1.4,
-     "esq_t": 10.0,
-     "n_x": 44
-    }
-   },
-   "marcador": "3-2"
-  },
-  {
-   "id": 564755,
-   "liga": "PD",
-   "fecha": "2026-11-21T13:00:00Z",
-   "local": "Alavés",
-   "visitante": "Deportivo",
-   "forma_local": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "P",
-    "G",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 39,
-     "btts": 52,
-     "gf": 1.1,
-     "gc": 1.1,
-     "rem": 12.1,
-     "rem_c": 10.6,
-     "pta": 4.2,
-     "pta_c": 3.6,
-     "esq": 5.7,
-     "esq_c": 4.5,
-     "fal": 14.8,
-     "fal_c": 13.4,
-     "tar": 2.4,
-     "tar_c": 2.7,
-     "esq_t": 10.2,
-     "n_x": 45
-    },
-    "visita": {
-     "n": 6,
-     "o25": 33,
-     "btts": 67,
-     "gf": 1.2,
-     "gc": 1.3,
-     "rem": 10.3,
-     "rem_c": 15.6,
-     "pta": 3.6,
-     "pta_c": 4.4,
-     "esq": 4.7,
-     "esq_c": 6.3,
-     "fal": 11.3,
-     "fal_c": 14.6,
-     "tar": 2.7,
-     "tar_c": 2.7,
-     "esq_t": 11.0,
-     "n_x": 7
-    }
-   },
-   "marcador": "3-1"
-  },
-  {
-   "id": 560643,
-   "liga": "PL",
-   "fecha": "2026-11-21T12:30:00Z",
-   "local": "Man City",
-   "visitante": "Fulham",
-   "forma_local": [
-    "G",
-    "P",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "G",
-    "E",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 72,
-     "btts": 56,
-     "gf": 2.3,
-     "gc": 1.0,
-     "rem": 16.6,
-     "rem_c": 8.5,
-     "pta": 5.9,
-     "pta_c": 3.2,
-     "esq": 6.9,
-     "esq_c": 3.2,
-     "fal": 8.8,
-     "fal_c": 11.3,
-     "tar": 1.5,
-     "tar_c": 2.3,
-     "esq_t": 10.1,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 43,
-     "o25": 47,
-     "btts": 58,
-     "gf": 1.1,
-     "gc": 1.4,
-     "rem": 12.2,
-     "rem_c": 12.6,
-     "pta": 3.7,
-     "pta_c": 4.3,
-     "esq": 5.1,
-     "esq_c": 5.0,
-     "fal": 11.5,
-     "fal_c": 9.1,
-     "tar": 2.3,
-     "tar_c": 1.4,
-     "esq_t": 10.1,
-     "n_x": 44
-    }
-   },
-   "marcador": "1-1"
   }
  ]
 }

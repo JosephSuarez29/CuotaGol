@@ -33,6 +33,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Athletic Club",
+   "partidos": 89,
+   "pct_over25": 43,
+   "pct_btts": 51,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Getafe CF",
    "partidos": 89,
    "pct_over25": 31,
@@ -121,20 +129,20 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Athletic Club",
-   "partidos": 88,
-   "pct_over25": 42,
-   "pct_btts": 50,
-   "racha_over25": 0,
-   "racha_btts": 0
+   "equipo": "Málaga CF",
+   "partidos": 14,
+   "pct_over25": 43,
+   "pct_btts": 64,
+   "racha_over25": 1,
+   "racha_btts": 1
   },
   {
    "equipo": "Real Betis Balompié",
-   "partidos": 89,
-   "pct_over25": 52,
+   "partidos": 90,
+   "pct_over25": 51,
    "pct_btts": 67,
    "racha_over25": 0,
-   "racha_btts": 1
+   "racha_btts": 0
   },
   {
    "equipo": "Girona FC",
@@ -178,7 +186,7 @@
   },
   {
    "equipo": "Rayo Vallecano de Madrid",
-   "partidos": 88,
+   "partidos": 89,
    "pct_over25": 43,
    "pct_btts": 53,
    "racha_over25": 0,
@@ -199,31 +207,23 @@
    "pct_btts": 67,
    "racha_over25": 0,
    "racha_btts": 1
-  },
-  {
-   "equipo": "Málaga CF",
-   "partidos": 13,
-   "pct_over25": 38,
-   "pct_btts": 62,
-   "racha_over25": 0,
-   "racha_btts": 0
   }
  ],
  "PL": [
   {
    "equipo": "Coventry City FC",
-   "partidos": 11,
-   "pct_over25": 64,
-   "pct_btts": 45,
-   "racha_over25": 3,
-   "racha_btts": 3
+   "partidos": 12,
+   "pct_over25": 67,
+   "pct_btts": 42,
+   "racha_over25": 4,
+   "racha_btts": 0
   },
   {
    "equipo": "Manchester United FC",
-   "partidos": 87,
-   "pct_over25": 55,
+   "partidos": 88,
+   "pct_over25": 56,
    "pct_btts": 56,
-   "racha_over25": 2,
+   "racha_over25": 3,
    "racha_btts": 0
   },
   {
@@ -251,6 +251,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Brentford FC",
+   "partidos": 88,
+   "pct_over25": 57,
+   "pct_btts": 58,
+   "racha_over25": 2,
+   "racha_btts": 0
+  },
+  {
    "equipo": "Crystal Palace FC",
    "partidos": 87,
    "pct_over25": 52,
@@ -265,6 +273,14 @@
    "pct_btts": 60,
    "racha_over25": 2,
    "racha_btts": 2
+  },
+  {
+   "equipo": "Leeds United FC",
+   "partidos": 50,
+   "pct_over25": 50,
+   "pct_btts": 56,
+   "racha_over25": 2,
+   "racha_btts": 0
   },
   {
    "equipo": "Arsenal FC",
@@ -295,22 +311,6 @@
    "partidos": 88,
    "pct_over25": 50,
    "pct_btts": 48,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
-   "equipo": "Brentford FC",
-   "partidos": 87,
-   "pct_over25": 56,
-   "pct_btts": 59,
-   "racha_over25": 1,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "Leeds United FC",
-   "partidos": 49,
-   "pct_over25": 49,
-   "pct_btts": 57,
    "racha_over25": 1,
    "racha_btts": 1
   },
