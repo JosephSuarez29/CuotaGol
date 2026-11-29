@@ -10,11 +10,11 @@
   },
   {
    "equipo": "Real Madrid CF",
-   "partidos": 89,
+   "partidos": 90,
    "pct_over25": 61,
-   "pct_btts": 56,
-   "racha_over25": 5,
-   "racha_btts": 1
+   "pct_btts": 57,
+   "racha_over25": 6,
+   "racha_btts": 2
   },
   {
    "equipo": "Real Racing Club de Santander",
@@ -26,11 +26,19 @@
   },
   {
    "equipo": "Club Atlético de Madrid",
-   "partidos": 89,
+   "partidos": 90,
    "pct_over25": 51,
-   "pct_btts": 47,
+   "pct_btts": 48,
+   "racha_over25": 3,
+   "racha_btts": 1
+  },
+  {
+   "equipo": "Deportivo Alavés",
+   "partidos": 90,
+   "pct_over25": 46,
+   "pct_btts": 57,
    "racha_over25": 2,
-   "racha_btts": 0
+   "racha_btts": 2
   },
   {
    "equipo": "Athletic Club",
@@ -53,14 +61,6 @@
    "partidos": 89,
    "pct_over25": 52,
    "pct_btts": 62,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
-   "equipo": "Deportivo Alavés",
-   "partidos": 89,
-   "pct_over25": 45,
-   "pct_btts": 56,
    "racha_over25": 1,
    "racha_btts": 1
   },
@@ -117,6 +117,14 @@
    "partidos": 52,
    "pct_over25": 48,
    "pct_btts": 54,
+   "racha_over25": 1,
+   "racha_btts": 2
+  },
+  {
+   "equipo": "Elche CF",
+   "partidos": 52,
+   "pct_over25": 56,
+   "pct_btts": 67,
    "racha_over25": 1,
    "racha_btts": 2
   },
@@ -199,14 +207,6 @@
    "pct_btts": 56,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Elche CF",
-   "partidos": 51,
-   "pct_over25": 55,
-   "pct_btts": 67,
-   "racha_over25": 0,
-   "racha_btts": 1
   }
  ],
  "PL": [
@@ -283,6 +283,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Ipswich Town FC",
+   "partidos": 50,
+   "pct_over25": 60,
+   "pct_btts": 64,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Arsenal FC",
    "partidos": 87,
    "pct_over25": 48,
@@ -315,20 +323,20 @@
    "racha_btts": 1
   },
   {
+   "equipo": "Aston Villa FC",
+   "partidos": 88,
+   "pct_over25": 58,
+   "pct_btts": 59,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Fulham FC",
    "partidos": 87,
    "pct_over25": 51,
    "pct_btts": 62,
    "racha_over25": 0,
    "racha_btts": 3
-  },
-  {
-   "equipo": "Ipswich Town FC",
-   "partidos": 49,
-   "pct_over25": 59,
-   "pct_btts": 63,
-   "racha_over25": 0,
-   "racha_btts": 0
   },
   {
    "equipo": "Wolverhampton Wanderers FC",
@@ -351,14 +359,6 @@
    "partidos": 87,
    "pct_over25": 55,
    "pct_btts": 62,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "Aston Villa FC",
-   "partidos": 87,
-   "pct_over25": 57,
-   "pct_btts": 59,
    "racha_over25": 0,
    "racha_btts": 0
   },
