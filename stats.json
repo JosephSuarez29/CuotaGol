@@ -2,11 +2,11 @@
  "PD": [
   {
    "equipo": "FC Barcelona",
-   "partidos": 89,
-   "pct_over25": 75,
+   "partidos": 90,
+   "pct_over25": 76,
    "pct_btts": 61,
-   "racha_over25": 11,
-   "racha_btts": 5
+   "racha_over25": 12,
+   "racha_btts": 6
   },
   {
    "equipo": "Real Madrid CF",
@@ -37,6 +37,14 @@
    "partidos": 90,
    "pct_over25": 46,
    "pct_btts": 57,
+   "racha_over25": 2,
+   "racha_btts": 2
+  },
+  {
+   "equipo": "RC Deportivo La Coruña",
+   "partidos": 14,
+   "pct_over25": 43,
+   "pct_btts": 79,
    "racha_over25": 2,
    "racha_btts": 2
   },
@@ -129,14 +137,6 @@
    "racha_btts": 2
   },
   {
-   "equipo": "RC Deportivo La Coruña",
-   "partidos": 13,
-   "pct_over25": 38,
-   "pct_btts": 77,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
    "equipo": "Málaga CF",
    "partidos": 14,
    "pct_over25": 43,
@@ -178,19 +178,19 @@
   },
   {
    "equipo": "CA Osasuna",
-   "partidos": 89,
+   "partidos": 90,
    "pct_over25": 46,
-   "pct_btts": 57,
+   "pct_btts": 58,
    "racha_over25": 0,
-   "racha_btts": 0
+   "racha_btts": 1
   },
   {
    "equipo": "Valencia CF",
-   "partidos": 89,
-   "pct_over25": 44,
+   "partidos": 90,
+   "pct_over25": 43,
    "pct_btts": 53,
    "racha_over25": 0,
-   "racha_btts": 0
+   "racha_btts": 1
   },
   {
    "equipo": "Rayo Vallecano de Madrid",
@@ -227,20 +227,20 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Liverpool FC",
-   "partidos": 87,
-   "pct_over25": 61,
-   "pct_btts": 61,
-   "racha_over25": 2,
-   "racha_btts": 0
+   "equipo": "Crystal Palace FC",
+   "partidos": 88,
+   "pct_over25": 52,
+   "pct_btts": 56,
+   "racha_over25": 3,
+   "racha_btts": 3
   },
   {
-   "equipo": "Everton FC",
-   "partidos": 87,
-   "pct_over25": 40,
-   "pct_btts": 45,
+   "equipo": "Arsenal FC",
+   "partidos": 88,
+   "pct_over25": 49,
+   "pct_btts": 50,
    "racha_over25": 2,
-   "racha_btts": 0
+   "racha_btts": 2
   },
   {
    "equipo": "West Ham United FC",
@@ -259,14 +259,6 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Crystal Palace FC",
-   "partidos": 87,
-   "pct_over25": 52,
-   "pct_btts": 55,
-   "racha_over25": 2,
-   "racha_btts": 2
-  },
-  {
    "equipo": "Chelsea FC",
    "partidos": 88,
    "pct_over25": 61,
@@ -283,28 +275,20 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Fulham FC",
+   "partidos": 88,
+   "pct_over25": 51,
+   "pct_btts": 62,
+   "racha_over25": 1,
+   "racha_btts": 4
+  },
+  {
    "equipo": "Ipswich Town FC",
    "partidos": 50,
    "pct_over25": 60,
    "pct_btts": 64,
    "racha_over25": 1,
    "racha_btts": 1
-  },
-  {
-   "equipo": "Arsenal FC",
-   "partidos": 87,
-   "pct_over25": 48,
-   "pct_btts": 49,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
-   "equipo": "Newcastle United FC",
-   "partidos": 87,
-   "pct_over25": 61,
-   "pct_btts": 59,
-   "racha_over25": 1,
-   "racha_btts": 2
   },
   {
    "equipo": "Southampton FC",
@@ -323,6 +307,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "AFC Bournemouth",
+   "partidos": 88,
+   "pct_over25": 56,
+   "pct_btts": 62,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Aston Villa FC",
    "partidos": 88,
    "pct_over25": 58,
@@ -331,12 +323,28 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Fulham FC",
-   "partidos": 87,
-   "pct_over25": 51,
-   "pct_btts": 62,
-   "racha_over25": 0,
+   "equipo": "Manchester City FC",
+   "partidos": 88,
+   "pct_over25": 62,
+   "pct_btts": 55,
+   "racha_over25": 1,
    "racha_btts": 3
+  },
+  {
+   "equipo": "Hull City AFC",
+   "partidos": 12,
+   "pct_over25": 42,
+   "pct_btts": 50,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
+   "equipo": "Liverpool FC",
+   "partidos": 88,
+   "pct_over25": 60,
+   "pct_btts": 61,
+   "racha_over25": 0,
+   "racha_btts": 1
   },
   {
    "equipo": "Wolverhampton Wanderers FC",
@@ -347,28 +355,28 @@
    "racha_btts": 2
   },
   {
+   "equipo": "Everton FC",
+   "partidos": 88,
+   "pct_over25": 40,
+   "pct_btts": 45,
+   "racha_over25": 0,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Brighton & Hove Albion FC",
-   "partidos": 87,
-   "pct_over25": 59,
+   "partidos": 88,
+   "pct_over25": 58,
    "pct_btts": 57,
    "racha_over25": 0,
    "racha_btts": 0
   },
   {
-   "equipo": "AFC Bournemouth",
-   "partidos": 87,
-   "pct_over25": 55,
-   "pct_btts": 62,
+   "equipo": "Newcastle United FC",
+   "partidos": 88,
+   "pct_over25": 60,
+   "pct_btts": 58,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Manchester City FC",
-   "partidos": 87,
-   "pct_over25": 62,
-   "pct_btts": 54,
-   "racha_over25": 0,
-   "racha_btts": 2
   },
   {
    "equipo": "Leicester City FC",
@@ -380,17 +388,17 @@
   },
   {
    "equipo": "Tottenham Hotspur FC",
-   "partidos": 87,
-   "pct_over25": 59,
+   "partidos": 88,
+   "pct_over25": 58,
    "pct_btts": 56,
    "racha_over25": 0,
    "racha_btts": 0
   },
   {
    "equipo": "Sunderland AFC",
-   "partidos": 49,
-   "pct_over25": 41,
-   "pct_btts": 45,
+   "partidos": 50,
+   "pct_over25": 40,
+   "pct_btts": 44,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -401,14 +409,6 @@
    "pct_btts": 58,
    "racha_over25": 0,
    "racha_btts": 1
-  },
-  {
-   "equipo": "Hull City AFC",
-   "partidos": 11,
-   "pct_over25": 36,
-   "pct_btts": 45,
-   "racha_over25": 0,
-   "racha_btts": 0
   }
  ],
  "CL": [
