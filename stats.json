@@ -33,10 +33,34 @@
    "racha_btts": 1
   },
   {
+   "equipo": "RC Celta de Vigo",
+   "partidos": 90,
+   "pct_over25": 52,
+   "pct_btts": 62,
+   "racha_over25": 2,
+   "racha_btts": 2
+  },
+  {
    "equipo": "Deportivo Alavés",
    "partidos": 90,
    "pct_over25": 46,
    "pct_btts": 57,
+   "racha_over25": 2,
+   "racha_btts": 2
+  },
+  {
+   "equipo": "Real Sociedad de Fútbol",
+   "partidos": 90,
+   "pct_over25": 54,
+   "pct_btts": 56,
+   "racha_over25": 2,
+   "racha_btts": 2
+  },
+  {
+   "equipo": "Villarreal CF",
+   "partidos": 90,
+   "pct_over25": 62,
+   "pct_btts": 66,
    "racha_over25": 2,
    "racha_btts": 2
   },
@@ -65,12 +89,12 @@
    "racha_btts": 0
   },
   {
-   "equipo": "RC Celta de Vigo",
-   "partidos": 89,
-   "pct_over25": 52,
-   "pct_btts": 62,
+   "equipo": "Sevilla FC",
+   "partidos": 90,
+   "pct_over25": 49,
+   "pct_btts": 59,
    "racha_over25": 1,
-   "racha_btts": 1
+   "racha_btts": 2
   },
   {
    "equipo": "CD Leganés",
@@ -79,14 +103,6 @@
    "pct_btts": 45,
    "racha_over25": 1,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Real Sociedad de Fútbol",
-   "partidos": 89,
-   "pct_over25": 54,
-   "pct_btts": 55,
-   "racha_over25": 1,
-   "racha_btts": 1
   },
   {
    "equipo": "RCD Mallorca",
@@ -103,14 +119,6 @@
    "pct_btts": 50,
    "racha_over25": 1,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Villarreal CF",
-   "partidos": 89,
-   "pct_over25": 62,
-   "pct_btts": 65,
-   "racha_over25": 1,
-   "racha_btts": 1
   },
   {
    "equipo": "Real Oviedo",
@@ -167,14 +175,6 @@
    "pct_btts": 63,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Sevilla FC",
-   "partidos": 89,
-   "pct_over25": 48,
-   "pct_btts": 58,
-   "racha_over25": 0,
-   "racha_btts": 1
   },
   {
    "equipo": "CA Osasuna",

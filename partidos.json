@@ -1,116 +1,11 @@
 {
- "generado": "2026-11-29T19:01+00:00",
+ "generado": "2026-11-30T04:05+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 564764,
-   "liga": "PD",
-   "fecha": "2026-11-29T20:00:00Z",
-   "local": "Real Sociedad",
-   "visitante": "Sevilla FC",
-   "forma_local": [
-    "G",
-    "G",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "P",
-    "E",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 59,
-     "btts": 55,
-     "gf": 1.5,
-     "gc": 1.3,
-     "rem": 12.8,
-     "rem_c": 10.7,
-     "pta": 4.6,
-     "pta_c": 3.7,
-     "esq": 6.5,
-     "esq_c": 4.2,
-     "fal": 14.2,
-     "fal_c": 12.3,
-     "tar": 2.2,
-     "tar_c": 2.5,
-     "esq_t": 10.6,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 44,
-     "o25": 57,
-     "btts": 61,
-     "gf": 1.3,
-     "gc": 1.8,
-     "rem": 11.1,
-     "rem_c": 11.7,
-     "pta": 3.8,
-     "pta_c": 4.8,
-     "esq": 4.5,
-     "esq_c": 4.9,
-     "fal": 13.7,
-     "fal_c": 11.5,
-     "tar": 2.5,
-     "tar_c": 1.8,
-     "esq_t": 9.4,
-     "n_x": 44
-    }
-   },
-   "modelo": {
-    "lam_l": 1.7,
-    "lam_v": 1.4,
-    "p1": 45,
-    "px": 23,
-    "p2": 32,
-    "o15": 82,
-    "o25": 60,
-    "o35": 38,
-    "btts": 62,
-    "pc0_l": 25,
-    "pc0_v": 18
-   },
-   "h2h": {
-    "todos": {
-     "vl": 6,
-     "e": 4,
-     "vv": 8,
-     "gl": 22,
-     "gv": 24,
-     "o15": 11,
-     "o25": 10,
-     "o35": 5,
-     "btts": 10,
-     "pc0_l": 5,
-     "pc0_v": 7,
-     "n": 18
-    },
-    "ult5": {
-     "vl": 2,
-     "e": 0,
-     "vv": 3,
-     "gl": 6,
-     "gv": 6,
-     "o15": 3,
-     "o25": 2,
-     "o35": 1,
-     "btts": 2,
-     "pc0_l": 1,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 564763,
    "liga": "PD",
@@ -300,9 +195,9 @@
    "visitante": "Real Madrid",
    "forma_local": [
     "G",
-    "G",
     "P",
     "G",
+    "P",
     "P"
    ],
    "forma_visita": [
@@ -315,11 +210,11 @@
    "cruces": [],
    "resumen": {
     "local": {
-     "n": 44,
-     "o25": 59,
-     "btts": 55,
+     "n": 45,
+     "o25": 60,
+     "btts": 56,
      "gf": 1.5,
-     "gc": 1.3,
+     "gc": 1.4,
      "rem": 12.8,
      "rem_c": 10.7,
      "pta": 4.6,
@@ -355,15 +250,15 @@
    },
    "modelo": {
     "lam_l": 1.07,
-    "lam_v": 1.81,
-    "p1": 22,
+    "lam_v": 1.88,
+    "p1": 21,
     "px": 23,
-    "p2": 55,
-    "o15": 78,
-    "o25": 55,
-    "o35": 33,
-    "btts": 55,
-    "pc0_l": 16,
+    "p2": 56,
+    "o15": 79,
+    "o25": 57,
+    "o35": 34,
+    "btts": 56,
+    "pc0_l": 15,
     "pc0_v": 34
    },
    "h2h": {
@@ -2265,16 +2160,16 @@
    "visitante": "Real Sociedad",
    "forma_local": [
     "P",
-    "P",
     "G",
     "P",
+    "G",
     "G"
    ],
    "forma_visita": [
     "G",
-    "G",
     "P",
     "G",
+    "P",
     "P"
    ],
    "cruces": [],
@@ -2321,8 +2216,8 @@
    "modelo": {
     "lam_l": 2.2,
     "lam_v": 1.18,
-    "p1": 60,
-    "px": 20,
+    "p1": 61,
+    "px": 19,
     "p2": 20,
     "o15": 85,
     "o25": 66,
@@ -2481,10 +2376,10 @@
     "G"
    ],
    "forma_visita": [
-    "G",
     "E",
     "P",
     "E",
+    "P",
     "P"
    ],
    "cruces": [],
@@ -2645,7 +2540,7 @@
    },
    "modelo": {
     "lam_l": 1.7,
-    "lam_v": 1.13,
+    "lam_v": 1.12,
     "p1": 51,
     "px": 24,
     "p2": 25,
@@ -2653,7 +2548,7 @@
     "o25": 54,
     "o35": 31,
     "btts": 55,
-    "pc0_l": 32,
+    "pc0_l": 33,
     "pc0_v": 18
    },
    "h2h": {
@@ -3211,9 +3106,251 @@
      "n": 5
     }
    }
+  },
+  {
+   "id": 564771,
+   "liga": "PD",
+   "fecha": "2026-12-06T20:00:00Z",
+   "local": "Atleti",
+   "visitante": "Real Betis",
+   "forma_local": [
+    "P",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "E",
+    "G",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 55,
+     "btts": 48,
+     "gf": 2.1,
+     "gc": 0.8,
+     "rem": 15.4,
+     "rem_c": 9.3,
+     "pta": 6.1,
+     "pta_c": 2.9,
+     "esq": 6.5,
+     "esq_c": 3.4,
+     "fal": 10.7,
+     "fal_c": 10.8,
+     "tar": 2.0,
+     "tar_c": 2.0,
+     "esq_t": 9.9,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 45,
+     "o25": 49,
+     "btts": 71,
+     "gf": 1.3,
+     "gc": 1.5,
+     "rem": 12.8,
+     "rem_c": 13.5,
+     "pta": 4.6,
+     "pta_c": 4.9,
+     "esq": 4.7,
+     "esq_c": 5.5,
+     "fal": 10.9,
+     "fal_c": 13.5,
+     "tar": 1.8,
+     "tar_c": 2.3,
+     "esq_t": 10.2,
+     "n_x": 45
+    }
+   },
+   "modelo": {
+    "lam_l": 1.94,
+    "lam_v": 0.99,
+    "p1": 60,
+    "px": 21,
+    "p2": 19,
+    "o15": 79,
+    "o25": 56,
+    "o35": 34,
+    "btts": 54,
+    "pc0_l": 37,
+    "pc0_v": 14
+   },
+   "h2h": {
+    "todos": {
+     "vl": 12,
+     "e": 3,
+     "vv": 3,
+     "gl": 25,
+     "gv": 9,
+     "o15": 9,
+     "o25": 6,
+     "o35": 2,
+     "btts": 6,
+     "pc0_l": 9,
+     "pc0_v": 5,
+     "n": 18
+    },
+    "ult5": {
+     "vl": 3,
+     "e": 0,
+     "vv": 2,
+     "gl": 8,
+     "gv": 4,
+     "o15": 3,
+     "o25": 2,
+     "o35": 1,
+     "btts": 2,
+     "pc0_l": 1,
+     "pc0_v": 2,
+     "n": 5
+    }
+   }
   }
  ],
  "recientes": [
+  {
+   "id": 564764,
+   "liga": "PD",
+   "fecha": "2026-11-29T20:00:00Z",
+   "local": "Real Sociedad",
+   "visitante": "Sevilla FC",
+   "forma_local": [
+    "G",
+    "G",
+    "P",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "E",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 44,
+     "o25": 59,
+     "btts": 55,
+     "gf": 1.5,
+     "gc": 1.3,
+     "rem": 12.8,
+     "rem_c": 10.7,
+     "pta": 4.6,
+     "pta_c": 3.7,
+     "esq": 6.5,
+     "esq_c": 4.2,
+     "fal": 14.2,
+     "fal_c": 12.3,
+     "tar": 2.2,
+     "tar_c": 2.5,
+     "esq_t": 10.6,
+     "n_x": 44
+    },
+    "visita": {
+     "n": 44,
+     "o25": 57,
+     "btts": 61,
+     "gf": 1.3,
+     "gc": 1.8,
+     "rem": 11.1,
+     "rem_c": 11.7,
+     "pta": 3.8,
+     "pta_c": 4.8,
+     "esq": 4.5,
+     "esq_c": 4.9,
+     "fal": 13.7,
+     "fal_c": 11.5,
+     "tar": 2.5,
+     "tar_c": 1.8,
+     "esq_t": 9.4,
+     "n_x": 44
+    }
+   },
+   "marcador": "2-4"
+  },
+  {
+   "id": 564758,
+   "liga": "PD",
+   "fecha": "2026-11-29T17:30:00Z",
+   "local": "Celta",
+   "visitante": "Villarreal",
+   "forma_local": [
+    "G",
+    "E",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "P",
+    "G"
+   ],
+   "cruces": [
+    {
+     "mercado": "btts",
+     "titulo": "Ambos anotan",
+     "nivel": "moderado",
+     "local_pct": 60,
+     "local_n": 45,
+     "visita_pct": 64,
+     "visita_n": 45,
+     "cumplido": true
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 45,
+     "o25": 51,
+     "btts": 60,
+     "gf": 1.6,
+     "gc": 1.2,
+     "rem": 11.9,
+     "rem_c": 11.0,
+     "pta": 4.8,
+     "pta_c": 3.7,
+     "esq": 4.3,
+     "esq_c": 3.8,
+     "fal": 11.0,
+     "fal_c": 12.5,
+     "tar": 1.7,
+     "tar_c": 2.2,
+     "esq_t": 8.2,
+     "n_x": 45
+    },
+    "visita": {
+     "n": 45,
+     "o25": 53,
+     "btts": 64,
+     "gf": 1.4,
+     "gc": 1.4,
+     "rem": 11.5,
+     "rem_c": 13.8,
+     "pta": 3.8,
+     "pta_c": 4.4,
+     "esq": 4.0,
+     "esq_c": 5.2,
+     "fal": 12.0,
+     "fal_c": 13.1,
+     "tar": 2.6,
+     "tar_c": 2.5,
+     "esq_t": 9.2,
+     "n_x": 45
+    }
+   },
+   "marcador": "1-2"
+  },
   {
    "id": 560654,
    "liga": "PL",
@@ -5125,69 +5262,6 @@
     }
    },
    "marcador": "1-1"
-  },
-  {
-   "id": 564753,
-   "liga": "PD",
-   "fecha": "2026-11-22T20:00:00Z",
-   "local": "Getafe",
-   "visitante": "Atleti",
-   "forma_local": [
-    "P",
-    "E",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "G",
-    "G",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 23,
-     "btts": 43,
-     "gf": 0.9,
-     "gc": 0.9,
-     "rem": 10.9,
-     "rem_c": 9.8,
-     "pta": 3.2,
-     "pta_c": 3.4,
-     "esq": 4.0,
-     "esq_c": 3.9,
-     "fal": 14.8,
-     "fal_c": 14.8,
-     "tar": 2.6,
-     "tar_c": 2.6,
-     "esq_t": 7.9,
-     "n_x": 45
-    },
-    "visita": {
-     "n": 44,
-     "o25": 45,
-     "btts": 48,
-     "gf": 1.4,
-     "gc": 1.1,
-     "rem": 11.3,
-     "rem_c": 12.7,
-     "pta": 4.2,
-     "pta_c": 3.9,
-     "esq": 4.9,
-     "esq_c": 4.4,
-     "fal": 11.4,
-     "fal_c": 10.8,
-     "tar": 2.1,
-     "tar_c": 1.7,
-     "esq_t": 9.3,
-     "n_x": 45
-    }
-   },
-   "marcador": "0-3"
   }
  ]
 }
