@@ -81,14 +81,6 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Getafe CF",
-   "partidos": 89,
-   "pct_over25": 31,
-   "pct_btts": 35,
-   "racha_over25": 1,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Sevilla FC",
    "partidos": 90,
    "pct_over25": 49,
@@ -153,6 +145,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "Getafe CF",
+   "partidos": 90,
+   "pct_over25": 31,
+   "pct_btts": 34,
+   "racha_over25": 0,
+   "racha_btts": 0
+  },
+  {
    "equipo": "Real Betis Balompié",
    "partidos": 90,
    "pct_over25": 51,
@@ -202,8 +202,8 @@
   },
   {
    "equipo": "RCD Espanyol de Barcelona",
-   "partidos": 89,
-   "pct_over25": 45,
+   "partidos": 90,
+   "pct_over25": 44,
    "pct_btts": 56,
    "racha_over25": 0,
    "racha_btts": 0
