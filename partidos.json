@@ -1,87 +1,11 @@
 {
- "generado": "2026-12-01T11:41+00:00",
+ "generado": "2026-12-02T08:31+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 560668,
-   "liga": "PL",
-   "fecha": "2026-12-01T20:00:00Z",
-   "local": "Coventry City",
-   "visitante": "Ipswich Town",
-   "forma_local": [
-    "P",
-    "G",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "E",
-    "P",
-    "P",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 6,
-     "o25": 67,
-     "btts": 50,
-     "gf": 1.7,
-     "gc": 1.8,
-     "rem": 11.7,
-     "rem_c": 15.0,
-     "pta": 4.7,
-     "pta_c": 4.2,
-     "esq": 4.2,
-     "esq_c": 4.5,
-     "fal": 10.0,
-     "fal_c": 11.2,
-     "tar": 0.8,
-     "tar_c": 1.8,
-     "esq_t": 8.7,
-     "n_x": 6
-    },
-    "visita": {
-     "n": 25,
-     "o25": 64,
-     "btts": 68,
-     "gf": 1.2,
-     "gc": 2.1,
-     "rem": 9.4,
-     "rem_c": 17.7,
-     "pta": 3.3,
-     "pta_c": 5.8,
-     "esq": 3.6,
-     "esq_c": 7.0,
-     "fal": 12.8,
-     "fal_c": 10.0,
-     "tar": 2.5,
-     "tar_c": 1.7,
-     "esq_t": 10.6,
-     "n_x": 25
-    }
-   },
-   "modelo": {
-    "lam_l": 2.02,
-    "lam_v": 1.45,
-    "p1": 51,
-    "px": 21,
-    "p2": 28,
-    "o15": 86,
-    "o25": 67,
-    "o35": 46,
-    "btts": 66,
-    "pc0_l": 23,
-    "pc0_v": 13
-   },
-   "h2h": null
-  },
   {
    "id": 564855,
    "liga": "PD",
@@ -355,7 +279,7 @@
    },
    "modelo": {
     "lam_l": 1.55,
-    "lam_v": 1.26,
+    "lam_v": 1.27,
     "p1": 44,
     "px": 25,
     "p2": 31,
@@ -649,7 +573,7 @@
     "o25": 38,
     "o35": 18,
     "btts": 43,
-    "pc0_l": 42,
+    "pc0_l": 41,
     "pc0_v": 26
    },
    "h2h": {
@@ -958,8 +882,8 @@
     "lam_l": 1.41,
     "lam_v": 1.14,
     "p1": 43,
-    "px": 27,
-    "p2": 30,
+    "px": 26,
+    "p2": 31,
     "o15": 72,
     "o25": 47,
     "o35": 25,
@@ -1171,7 +1095,7 @@
     "px": 26,
     "p2": 37,
     "o15": 76,
-    "o25": 51,
+    "o25": 52,
     "o35": 29,
     "btts": 56,
     "pc0_l": 26,
@@ -1518,11 +1442,11 @@
     "P"
    ],
    "forma_visita": [
-    "P",
     "G",
     "P",
     "G",
-    "P"
+    "P",
+    "G"
    ],
    "cruces": [],
    "resumen": {
@@ -1595,10 +1519,10 @@
    ],
    "forma_visita": [
     "E",
+    "P",
+    "P",
     "E",
-    "P",
-    "P",
-    "E"
+    "P"
    ],
    "cruces": [],
    "resumen": {
@@ -1622,9 +1546,9 @@
      "n_x": 25
     },
     "visita": {
-     "n": 25,
-     "o25": 64,
-     "btts": 68,
+     "n": 26,
+     "o25": 62,
+     "btts": 65,
      "gf": 1.2,
      "gc": 2.1,
      "rem": 9.4,
@@ -1643,15 +1567,15 @@
    },
    "modelo": {
     "lam_l": 1.98,
-    "lam_v": 1.02,
+    "lam_v": 0.99,
     "p1": 60,
-    "px": 21,
-    "p2": 19,
+    "px": 22,
+    "p2": 18,
     "o15": 80,
-    "o25": 58,
+    "o25": 57,
     "o35": 35,
-    "btts": 55,
-    "pc0_l": 36,
+    "btts": 54,
+    "pc0_l": 37,
     "pc0_v": 14
    },
    "h2h": null
@@ -2215,7 +2139,7 @@
    },
    "modelo": {
     "lam_l": 1.5,
-    "lam_v": 1.62,
+    "lam_v": 1.63,
     "p1": 35,
     "px": 24,
     "p2": 41,
@@ -2857,8 +2781,8 @@
     "lam_l": 0.97,
     "lam_v": 1.87,
     "p1": 19,
-    "px": 23,
-    "p2": 58,
+    "px": 22,
+    "p2": 59,
     "o15": 78,
     "o25": 54,
     "o35": 32,
@@ -3211,9 +3135,560 @@
      "n": 2
     }
    }
+  },
+  {
+   "id": 575413,
+   "liga": "CL",
+   "fecha": "2026-12-08T17:45:00Z",
+   "local": "Villarreal",
+   "visitante": "Sabah FK",
+   "forma_local": [
+    "P",
+    "G",
+    "P",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 83,
+     "btts": 67,
+     "gf": 1.3,
+     "gc": 2.7
+    },
+    "visita": {
+     "n": 2,
+     "o25": 100,
+     "btts": 50,
+     "gf": 0.5,
+     "gc": 4.0
+    }
+   },
+   "modelo": {
+    "lam_l": 2.03,
+    "lam_v": 1.72,
+    "p1": 46,
+    "px": 21,
+    "p2": 33,
+    "o15": 89,
+    "o25": 72,
+    "o35": 52,
+    "btts": 71,
+    "pc0_l": 18,
+    "pc0_v": 13
+   },
+   "h2h": null
+  },
+  {
+   "id": 575414,
+   "liga": "CL",
+   "fecha": "2026-12-08T17:45:00Z",
+   "local": "Viking",
+   "visitante": "Feyenoord",
+   "forma_local": [
+    "P",
+    "E",
+    "P",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 100,
+     "btts": 100,
+     "gf": 3.5,
+     "gc": 2.0
+    },
+    "visita": {
+     "n": 8,
+     "o25": 75,
+     "btts": 88,
+     "gf": 1.6,
+     "gc": 2.6
+    }
+   },
+   "modelo": {
+    "lam_l": 2.56,
+    "lam_v": 1.64,
+    "p1": 58,
+    "px": 18,
+    "p2": 24,
+    "o15": 92,
+    "o25": 79,
+    "o35": 60,
+    "btts": 74,
+    "pc0_l": 19,
+    "pc0_v": 8
+   },
+   "h2h": null
+  },
+  {
+   "id": 575415,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Barça",
+   "visitante": "Man City",
+   "forma_local": [
+    "G",
+    "G",
+    "G",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "G",
+    "P",
+    "E",
+    "E",
+    "E"
+   ],
+   "cruces": [
+    {
+     "mercado": "o25",
+     "titulo": "Más de 2.5 goles",
+     "nivel": "fuerte",
+     "local_pct": 93,
+     "local_n": 15,
+     "visita_pct": 75,
+     "visita_n": 12
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 15,
+     "o25": 93,
+     "btts": 67,
+     "gf": 3.5,
+     "gc": 1.1
+    },
+    "visita": {
+     "n": 12,
+     "o25": 75,
+     "btts": 58,
+     "gf": 1.7,
+     "gc": 2.0
+    }
+   },
+   "modelo": {
+    "lam_l": 2.89,
+    "lam_v": 1.36,
+    "p1": 69,
+    "px": 16,
+    "p2": 15,
+    "o15": 92,
+    "o25": 80,
+    "o35": 61,
+    "btts": 70,
+    "pc0_l": 26,
+    "pc0_v": 6
+   },
+   "h2h": null
+  },
+  {
+   "id": 575416,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Aston Villa",
+   "visitante": "PSG",
+   "forma_local": [
+    "P",
+    "E",
+    "E",
+    "P",
+    "E"
+   ],
+   "forma_visita": [
+    "G",
+    "G",
+    "G",
+    "G",
+    "E"
+   ],
+   "cruces": [
+    {
+     "mercado": "o25",
+     "titulo": "Más de 2.5 goles",
+     "nivel": "moderado",
+     "local_pct": 62,
+     "local_n": 8,
+     "visita_pct": 67,
+     "visita_n": 18
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 8,
+     "o25": 62,
+     "btts": 38,
+     "gf": 2.8,
+     "gc": 0.6
+    },
+    "visita": {
+     "n": 18,
+     "o25": 67,
+     "btts": 50,
+     "gf": 2.6,
+     "gc": 1.0
+    }
+   },
+   "modelo": {
+    "lam_l": 1.58,
+    "lam_v": 1.64,
+    "p1": 37,
+    "px": 23,
+    "p2": 40,
+    "o15": 83,
+    "o25": 62,
+    "o35": 40,
+    "btts": 64,
+    "pc0_l": 19,
+    "pc0_v": 21
+   },
+   "h2h": null
+  },
+  {
+   "id": 575417,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Bayern",
+   "visitante": "Slavia Praha",
+   "forma_local": [
+    "G",
+    "E",
+    "E",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "E",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 16,
+     "o25": 69,
+     "btts": 62,
+     "gf": 2.9,
+     "gc": 0.9
+    },
+    "visita": {
+     "n": 6,
+     "o25": 67,
+     "btts": 33,
+     "gf": 0.5,
+     "gc": 2.3
+    }
+   },
+   "modelo": {
+    "lam_l": 2.74,
+    "lam_v": 0.87,
+    "p1": 77,
+    "px": 14,
+    "p2": 9,
+    "o15": 87,
+    "o25": 70,
+    "o35": 49,
+    "btts": 54,
+    "pc0_l": 42,
+    "pc0_v": 6
+   },
+   "h2h": null
+  },
+  {
+   "id": 575418,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Napoli",
+   "visitante": "Club Brugge",
+   "forma_local": [
+    "P",
+    "P",
+    "G",
+    "P",
+    "E"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "G",
+    "G",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 50,
+     "btts": 50,
+     "gf": 1.7,
+     "gc": 1.3
+    },
+    "visita": {
+     "n": 13,
+     "o25": 85,
+     "btts": 69,
+     "gf": 1.5,
+     "gc": 2.2
+    }
+   },
+   "modelo": {
+    "lam_l": 2.0,
+    "lam_v": 1.42,
+    "p1": 51,
+    "px": 22,
+    "p2": 27,
+    "o15": 85,
+    "o25": 66,
+    "o35": 44,
+    "btts": 65,
+    "pc0_l": 24,
+    "pc0_v": 14
+   },
+   "h2h": null
+  },
+  {
+   "id": 575419,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Roma",
+   "visitante": "Sporting CP",
+   "forma_local": [
+    "E",
+    "P",
+    "G",
+    "P",
+    "E"
+   ],
+   "forma_visita": [
+    "G",
+    "G",
+    "P",
+    "G",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 100,
+     "btts": 50,
+     "gf": 3.5,
+     "gc": 2.0
+    },
+    "visita": {
+     "n": 13,
+     "o25": 46,
+     "btts": 54,
+     "gf": 1.1,
+     "gc": 1.2
+    }
+   },
+   "modelo": {
+    "lam_l": 1.76,
+    "lam_v": 1.33,
+    "p1": 47,
+    "px": 24,
+    "p2": 29,
+    "o15": 81,
+    "o25": 60,
+    "o35": 37,
+    "btts": 61,
+    "pc0_l": 26,
+    "pc0_v": 17
+   },
+   "h2h": null
+  },
+  {
+   "id": 575420,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "Man United",
+   "visitante": "RB Leipzig",
+   "forma_local": [
+    "G",
+    "E",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "P",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 100,
+     "btts": 50,
+     "gf": 3.5,
+     "gc": 1.0
+    },
+    "visita": {
+     "n": 6,
+     "o25": 67,
+     "btts": 67,
+     "gf": 0.7,
+     "gc": 2.5
+    }
+   },
+   "modelo": {
+    "lam_l": 2.45,
+    "lam_v": 1.12,
+    "p1": 67,
+    "px": 17,
+    "p2": 16,
+    "o15": 87,
+    "o25": 69,
+    "o35": 48,
+    "btts": 62,
+    "pc0_l": 33,
+    "pc0_v": 9
+   },
+   "h2h": null
+  },
+  {
+   "id": 575421,
+   "liga": "CL",
+   "fecha": "2026-12-08T20:00:00Z",
+   "local": "PAE AEK",
+   "visitante": "Galatasaray",
+   "forma_local": [
+    "G",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 50,
+     "btts": 50,
+     "gf": 1.5,
+     "gc": 1.5
+    },
+    "visita": {
+     "n": 8,
+     "o25": 75,
+     "btts": 50,
+     "gf": 1.4,
+     "gc": 2.5
+    }
+   },
+   "modelo": {
+    "lam_l": 2.12,
+    "lam_v": 1.45,
+    "p1": 53,
+    "px": 21,
+    "p2": 26,
+    "o15": 87,
+    "o25": 69,
+    "o35": 48,
+    "btts": 67,
+    "pc0_l": 24,
+    "pc0_v": 12
+   },
+   "h2h": null
   }
  ],
  "recientes": [
+  {
+   "id": 560668,
+   "liga": "PL",
+   "fecha": "2026-12-01T20:00:00Z",
+   "local": "Coventry City",
+   "visitante": "Ipswich Town",
+   "forma_local": [
+    "P",
+    "G",
+    "P",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "E",
+    "E",
+    "P",
+    "P",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 67,
+     "btts": 50,
+     "gf": 1.7,
+     "gc": 1.8,
+     "rem": 11.7,
+     "rem_c": 15.0,
+     "pta": 4.7,
+     "pta_c": 4.2,
+     "esq": 4.2,
+     "esq_c": 4.5,
+     "fal": 10.0,
+     "fal_c": 11.2,
+     "tar": 0.8,
+     "tar_c": 1.8,
+     "esq_t": 8.7,
+     "n_x": 6
+    },
+    "visita": {
+     "n": 25,
+     "o25": 64,
+     "btts": 68,
+     "gf": 1.2,
+     "gc": 2.1,
+     "rem": 9.4,
+     "rem_c": 17.7,
+     "pta": 3.3,
+     "pta_c": 5.8,
+     "esq": 3.6,
+     "esq_c": 7.0,
+     "fal": 12.8,
+     "fal_c": 10.0,
+     "tar": 2.5,
+     "tar_c": 1.7,
+     "esq_t": 10.6,
+     "n_x": 25
+    }
+   },
+   "marcador": "2-0"
+  },
   {
    "id": 564763,
    "liga": "PD",
@@ -4842,363 +5317,6 @@
     }
    },
    "marcador": "0-1"
-  },
-  {
-   "id": 575397,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Real Madrid",
-   "visitante": "PSV",
-   "forma_local": [
-    "G",
-    "G",
-    "G",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "P",
-    "G",
-    "P"
-   ],
-   "cruces": [
-    {
-     "mercado": "btts",
-     "titulo": "Ambos anotan",
-     "nivel": "moderado",
-     "local_pct": 88,
-     "local_n": 16,
-     "visita_pct": 67,
-     "visita_n": 12,
-     "cumplido": true
-    }
-   ],
-   "resumen": {
-    "local": {
-     "n": 16,
-     "o25": 94,
-     "btts": 88,
-     "gf": 2.6,
-     "gc": 1.2
-    },
-    "visita": {
-     "n": 12,
-     "o25": 50,
-     "btts": 67,
-     "gf": 1.2,
-     "gc": 1.5
-    }
-   },
-   "marcador": "5-1"
-  },
-  {
-   "id": 575398,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Man City",
-   "visitante": "Napoli",
-   "forma_local": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "P",
-    "G",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 12,
-     "o25": 67,
-     "btts": 58,
-     "gf": 2.4,
-     "gc": 1.4
-    },
-    "visita": {
-     "n": 6,
-     "o25": 50,
-     "btts": 67,
-     "gf": 0.8,
-     "gc": 3.0
-    }
-   },
-   "marcador": "2-2"
-  },
-  {
-   "id": 575399,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Arsenal",
-   "visitante": "Dortmund",
-   "forma_local": [
-    "G",
-    "G",
-    "G",
-    "G",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "P",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 15,
-     "o25": 53,
-     "btts": 20,
-     "gf": 2.1,
-     "gc": 0.4
-    },
-    "visita": {
-     "n": 14,
-     "o25": 86,
-     "btts": 57,
-     "gf": 1.9,
-     "gc": 2.1
-    }
-   },
-   "marcador": "1-1"
-  },
-  {
-   "id": 575400,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Feyenoord",
-   "visitante": "Porto",
-   "forma_local": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "P",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 8,
-     "o25": 75,
-     "btts": 38,
-     "gf": 1.5,
-     "gc": 2.0
-    },
-    "visita": {
-     "n": 1,
-     "o25": 100,
-     "btts": 100,
-     "gf": 2.0,
-     "gc": 3.0
-    }
-   },
-   "marcador": "0-1"
-  },
-  {
-   "id": 575401,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Sl. Bratislava",
-   "visitante": "Real Betis",
-   "forma_local": [
-    "P",
-    "P",
-    "P",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "G",
-    "P",
-    "G",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 5,
-     "o25": 100,
-     "btts": 60,
-     "gf": 0.8,
-     "gc": 3.4
-    },
-    "visita": {
-     "n": 2,
-     "o25": 100,
-     "btts": 100,
-     "gf": 2.0,
-     "gc": 2.0
-    }
-   },
-   "marcador": "0-2"
-  },
-  {
-   "id": 575402,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "RB Leipzig",
-   "visitante": "RC Lens",
-   "forma_local": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 6,
-     "o25": 67,
-     "btts": 67,
-     "gf": 1.5,
-     "gc": 1.8
-    },
-    "visita": {
-     "n": 2,
-     "o25": 100,
-     "btts": 50,
-     "gf": 1.5,
-     "gc": 2.5
-    }
-   },
-   "marcador": "3-1"
-  },
-  {
-   "id": 575403,
-   "liga": "CL",
-   "fecha": "2026-11-24T20:00:00Z",
-   "local": "Como 1907",
-   "visitante": "PAE AEK",
-   "forma_local": [
-    "G",
-    "P",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 2,
-     "o25": 100,
-     "btts": 100,
-     "gf": 4.0,
-     "gc": 1.0
-    },
-    "visita": {
-     "n": 2,
-     "o25": 100,
-     "btts": 100,
-     "gf": 1.0,
-     "gc": 4.0
-    }
-   },
-   "marcador": "1-0"
-  },
-  {
-   "id": 575395,
-   "liga": "CL",
-   "fecha": "2026-11-24T17:45:00Z",
-   "local": "Galatasaray",
-   "visitante": "Aston Villa",
-   "forma_local": [
-    "P",
-    "P",
-    "P",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "G",
-    "E",
-    "P",
-    "E",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 8,
-     "o25": 38,
-     "btts": 50,
-     "gf": 1.8,
-     "gc": 1.1
-    },
-    "visita": {
-     "n": 8,
-     "o25": 75,
-     "btts": 50,
-     "gf": 1.6,
-     "gc": 1.6
-    }
-   },
-   "marcador": "1-0"
-  },
-  {
-   "id": 575396,
-   "liga": "CL",
-   "fecha": "2026-11-24T17:45:00Z",
-   "local": "Bodø/Glimt",
-   "visitante": "LASK",
-   "forma_local": [
-    "P",
-    "P",
-    "G",
-    "P",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "P",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 8,
-     "o25": 62,
-     "btts": 50,
-     "gf": 1.8,
-     "gc": 1.0
-    },
-    "visita": {
-     "n": 2,
-     "o25": 50,
-     "btts": 50,
-     "gf": 1.5,
-     "gc": 1.5
-    }
-   },
-   "marcador": "1-0"
   }
  ]
 }

@@ -211,14 +211,6 @@
  ],
  "PL": [
   {
-   "equipo": "Coventry City FC",
-   "partidos": 12,
-   "pct_over25": 67,
-   "pct_btts": 42,
-   "racha_over25": 4,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Manchester United FC",
    "partidos": 88,
    "pct_over25": 56,
@@ -283,14 +275,6 @@
    "racha_btts": 4
   },
   {
-   "equipo": "Ipswich Town FC",
-   "partidos": 50,
-   "pct_over25": 60,
-   "pct_btts": 64,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
    "equipo": "Southampton FC",
    "partidos": 38,
    "pct_over25": 61,
@@ -337,6 +321,14 @@
    "pct_btts": 50,
    "racha_over25": 1,
    "racha_btts": 1
+  },
+  {
+   "equipo": "Ipswich Town FC",
+   "partidos": 51,
+   "pct_over25": 59,
+   "pct_btts": 63,
+   "racha_over25": 0,
+   "racha_btts": 0
   },
   {
    "equipo": "Liverpool FC",
@@ -409,6 +401,14 @@
    "pct_btts": 58,
    "racha_over25": 0,
    "racha_btts": 1
+  },
+  {
+   "equipo": "Coventry City FC",
+   "partidos": 13,
+   "pct_over25": 62,
+   "pct_btts": 38,
+   "racha_over25": 0,
+   "racha_btts": 0
   }
  ],
  "CL": [
