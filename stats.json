@@ -251,14 +251,6 @@
    "racha_btts": 2
   },
   {
-   "equipo": "Fulham FC",
-   "partidos": 88,
-   "pct_over25": 51,
-   "pct_btts": 62,
-   "racha_over25": 1,
-   "racha_btts": 4
-  },
-  {
    "equipo": "Liverpool FC",
    "partidos": 89,
    "pct_over25": 61,
@@ -297,6 +289,14 @@
    "pct_btts": 45,
    "racha_over25": 1,
    "racha_btts": 1
+  },
+  {
+   "equipo": "Fulham FC",
+   "partidos": 89,
+   "pct_over25": 51,
+   "pct_btts": 63,
+   "racha_over25": 0,
+   "racha_btts": 5
   },
   {
    "equipo": "Ipswich Town FC",
@@ -372,11 +372,11 @@
   },
   {
    "equipo": "Tottenham Hotspur FC",
-   "partidos": 88,
-   "pct_over25": 58,
+   "partidos": 89,
+   "pct_over25": 57,
    "pct_btts": 56,
    "racha_over25": 0,
-   "racha_btts": 0
+   "racha_btts": 1
   },
   {
    "equipo": "Burnley FC",
