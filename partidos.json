@@ -1,116 +1,11 @@
 {
- "generado": "2026-12-04T19:37+00:00",
+ "generado": "2026-12-05T04:12+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 564770,
-   "liga": "PD",
-   "fecha": "2026-12-04T20:00:00Z",
-   "local": "Alavés",
-   "visitante": "Espanyol",
-   "forma_local": [
-    "E",
-    "P",
-    "E",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "E",
-    "G",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 45,
-     "o25": 40,
-     "btts": 53,
-     "gf": 1.2,
-     "gc": 1.1,
-     "rem": 12.1,
-     "rem_c": 10.6,
-     "pta": 4.2,
-     "pta_c": 3.6,
-     "esq": 5.7,
-     "esq_c": 4.5,
-     "fal": 14.8,
-     "fal_c": 13.4,
-     "tar": 2.4,
-     "tar_c": 2.7,
-     "esq_t": 10.2,
-     "n_x": 45
-    },
-    "visita": {
-     "n": 45,
-     "o25": 49,
-     "btts": 56,
-     "gf": 1.0,
-     "gc": 1.5,
-     "rem": 10.2,
-     "rem_c": 16.1,
-     "pta": 3.0,
-     "pta_c": 6.0,
-     "esq": 3.8,
-     "esq_c": 5.9,
-     "fal": 14.0,
-     "fal_c": 11.9,
-     "tar": 2.6,
-     "tar_c": 2.2,
-     "esq_t": 9.6,
-     "n_x": 45
-    }
-   },
-   "modelo": {
-    "lam_l": 1.25,
-    "lam_v": 1.0,
-    "p1": 42,
-    "px": 28,
-    "p2": 30,
-    "o15": 66,
-    "o25": 39,
-    "o35": 19,
-    "btts": 45,
-    "pc0_l": 37,
-    "pc0_v": 29
-   },
-   "h2h": {
-    "todos": {
-     "vl": 5,
-     "e": 2,
-     "vv": 5,
-     "gl": 12,
-     "gv": 13,
-     "o15": 7,
-     "o25": 6,
-     "o35": 1,
-     "btts": 6,
-     "pc0_l": 3,
-     "pc0_v": 5,
-     "n": 12
-    },
-    "ult5": {
-     "vl": 3,
-     "e": 0,
-     "vv": 2,
-     "gl": 8,
-     "gv": 7,
-     "o15": 4,
-     "o25": 4,
-     "o35": 1,
-     "btts": 4,
-     "pc0_l": 0,
-     "pc0_v": 1,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 560676,
    "liga": "PL",
@@ -916,7 +811,7 @@
     }
    },
    "modelo": {
-    "lam_l": 2.21,
+    "lam_l": 2.2,
     "lam_v": 1.18,
     "p1": 61,
     "px": 20,
@@ -1872,7 +1767,7 @@
    },
    "modelo": {
     "lam_l": 1.95,
-    "lam_v": 0.99,
+    "lam_v": 0.98,
     "p1": 60,
     "px": 21,
     "p2": 19,
@@ -3098,9 +2993,177 @@
     "pc0_v": 18
    },
    "h2h": null
+  },
+  {
+   "id": 564783,
+   "liga": "PD",
+   "fecha": "2026-12-11T20:00:00Z",
+   "local": "Elche",
+   "visitante": "Sevilla FC",
+   "forma_local": [
+    "G",
+    "P",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "G",
+    "P",
+    "E",
+    "E",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 26,
+     "o25": 54,
+     "btts": 54,
+     "gf": 1.4,
+     "gc": 1.4,
+     "rem": 13.2,
+     "rem_c": 12.7,
+     "pta": 4.5,
+     "pta_c": 4.4,
+     "esq": 4.9,
+     "esq_c": 3.6,
+     "fal": 13.5,
+     "fal_c": 13.8,
+     "tar": 2.2,
+     "tar_c": 2.2,
+     "esq_t": 8.5,
+     "n_x": 26
+    },
+    "visita": {
+     "n": 45,
+     "o25": 58,
+     "btts": 62,
+     "gf": 1.4,
+     "gc": 1.8,
+     "rem": 11.1,
+     "rem_c": 11.8,
+     "pta": 3.9,
+     "pta_c": 4.9,
+     "esq": 4.5,
+     "esq_c": 4.8,
+     "fal": 13.7,
+     "fal_c": 11.4,
+     "tar": 2.6,
+     "tar_c": 1.8,
+     "esq_t": 9.3,
+     "n_x": 45
+    }
+   },
+   "modelo": {
+    "lam_l": 1.64,
+    "lam_v": 1.49,
+    "p1": 41,
+    "px": 24,
+    "p2": 35,
+    "o15": 82,
+    "o25": 60,
+    "o35": 38,
+    "btts": 62,
+    "pc0_l": 23,
+    "pc0_v": 19
+   },
+   "h2h": {
+    "todos": {
+     "vl": 1,
+     "e": 4,
+     "vv": 3,
+     "gl": 8,
+     "gv": 14,
+     "o15": 8,
+     "o25": 4,
+     "o35": 2,
+     "btts": 5,
+     "pc0_l": 0,
+     "pc0_v": 3,
+     "n": 8
+    },
+    "ult5": {
+     "vl": 0,
+     "e": 3,
+     "vv": 2,
+     "gl": 5,
+     "gv": 10,
+     "o15": 5,
+     "o25": 3,
+     "o35": 2,
+     "btts": 3,
+     "pc0_l": 0,
+     "pc0_v": 2,
+     "n": 5
+    }
+   }
   }
  ],
  "recientes": [
+  {
+   "id": 564770,
+   "liga": "PD",
+   "fecha": "2026-12-04T20:00:00Z",
+   "local": "Alavés",
+   "visitante": "Espanyol",
+   "forma_local": [
+    "E",
+    "P",
+    "E",
+    "G",
+    "G"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "E",
+    "G",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 45,
+     "o25": 40,
+     "btts": 53,
+     "gf": 1.2,
+     "gc": 1.1,
+     "rem": 12.1,
+     "rem_c": 10.6,
+     "pta": 4.2,
+     "pta_c": 3.6,
+     "esq": 5.7,
+     "esq_c": 4.5,
+     "fal": 14.8,
+     "fal_c": 13.4,
+     "tar": 2.4,
+     "tar_c": 2.7,
+     "esq_t": 10.2,
+     "n_x": 45
+    },
+    "visita": {
+     "n": 45,
+     "o25": 49,
+     "btts": 56,
+     "gf": 1.0,
+     "gc": 1.5,
+     "rem": 10.2,
+     "rem_c": 16.1,
+     "pta": 3.0,
+     "pta_c": 6.0,
+     "esq": 3.8,
+     "esq_c": 5.9,
+     "fal": 14.0,
+     "fal_c": 11.9,
+     "tar": 2.6,
+     "tar_c": 2.2,
+     "esq_t": 9.6,
+     "n_x": 45
+    }
+   },
+   "marcador": "2-2"
+  },
   {
    "id": 560662,
    "liga": "PL",
@@ -5012,132 +5075,6 @@
     }
    },
    "marcador": "0-1"
-  },
-  {
-   "id": 560658,
-   "liga": "PL",
-   "fecha": "2026-11-27T20:00:00Z",
-   "local": "Nottingham",
-   "visitante": "Chelsea",
-   "forma_local": [
-    "P",
-    "E",
-    "P",
-    "G",
-    "P"
-   ],
-   "forma_visita": [
-    "G",
-    "P",
-    "G",
-    "P",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 43,
-     "o25": 35,
-     "btts": 40,
-     "gf": 1.1,
-     "gc": 1.0,
-     "rem": 13.7,
-     "rem_c": 12.0,
-     "pta": 4.1,
-     "pta_c": 3.8,
-     "esq": 5.0,
-     "esq_c": 4.9,
-     "fal": 10.7,
-     "fal_c": 11.2,
-     "tar": 1.4,
-     "tar_c": 2.0,
-     "esq_t": 9.9,
-     "n_x": 44
-    },
-    "visita": {
-     "n": 43,
-     "o25": 63,
-     "btts": 58,
-     "gf": 1.6,
-     "gc": 1.4,
-     "rem": 12.7,
-     "rem_c": 11.3,
-     "pta": 4.6,
-     "pta_c": 4.6,
-     "esq": 5.5,
-     "esq_c": 4.3,
-     "fal": 11.5,
-     "fal_c": 12.4,
-     "tar": 2.6,
-     "tar_c": 2.4,
-     "esq_t": 9.8,
-     "n_x": 44
-    }
-   },
-   "marcador": "3-2"
-  },
-  {
-   "id": 564765,
-   "liga": "PD",
-   "fecha": "2026-11-27T20:00:00Z",
-   "local": "Levante",
-   "visitante": "Santander",
-   "forma_local": [
-    "G",
-    "P",
-    "P",
-    "E",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "P",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 25,
-     "o25": 48,
-     "btts": 60,
-     "gf": 1.6,
-     "gc": 1.6,
-     "rem": 15.5,
-     "rem_c": 14.2,
-     "pta": 4.5,
-     "pta_c": 4.8,
-     "esq": 5.2,
-     "esq_c": 4.7,
-     "fal": 12.2,
-     "fal_c": 13.2,
-     "tar": 2.1,
-     "tar_c": 2.1,
-     "esq_t": 9.9,
-     "n_x": 26
-    },
-    "visita": {
-     "n": 6,
-     "o25": 67,
-     "btts": 50,
-     "gf": 1.0,
-     "gc": 3.2,
-     "rem": 10.9,
-     "rem_c": 18.6,
-     "pta": 4.4,
-     "pta_c": 6.7,
-     "esq": 3.9,
-     "esq_c": 8.6,
-     "fal": 11.1,
-     "fal_c": 14.3,
-     "tar": 2.7,
-     "tar_c": 2.7,
-     "esq_t": 12.4,
-     "n_x": 7
-    }
-   },
-   "marcador": "1-3"
   }
  ]
 }

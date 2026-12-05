@@ -33,6 +33,14 @@
    "racha_btts": 2
   },
   {
+   "equipo": "Deportivo Alavés",
+   "partidos": 91,
+   "pct_over25": 46,
+   "pct_btts": 57,
+   "racha_over25": 3,
+   "racha_btts": 3
+  },
+  {
    "equipo": "Real Sociedad de Fútbol",
    "partidos": 91,
    "pct_over25": 55,
@@ -45,14 +53,6 @@
    "partidos": 90,
    "pct_over25": 52,
    "pct_btts": 62,
-   "racha_over25": 2,
-   "racha_btts": 2
-  },
-  {
-   "equipo": "Deportivo Alavés",
-   "partidos": 90,
-   "pct_over25": 46,
-   "pct_btts": 57,
    "racha_over25": 2,
    "racha_btts": 2
   },
@@ -111,6 +111,14 @@
    "pct_btts": 50,
    "racha_over25": 1,
    "racha_btts": 0
+  },
+  {
+   "equipo": "RCD Espanyol de Barcelona",
+   "partidos": 91,
+   "pct_over25": 45,
+   "pct_btts": 56,
+   "racha_over25": 1,
+   "racha_btts": 1
   },
   {
    "equipo": "Real Oviedo",
@@ -197,14 +205,6 @@
    "partidos": 89,
    "pct_over25": 43,
    "pct_btts": 53,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "RCD Espanyol de Barcelona",
-   "partidos": 90,
-   "pct_over25": 44,
-   "pct_btts": 56,
    "racha_over25": 0,
    "racha_btts": 0
   }
