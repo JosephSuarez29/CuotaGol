@@ -17,20 +17,20 @@
    "racha_btts": 4
   },
   {
+   "equipo": "Club Atlético de Madrid",
+   "partidos": 92,
+   "pct_over25": 52,
+   "pct_btts": 49,
+   "racha_over25": 5,
+   "racha_btts": 3
+  },
+  {
    "equipo": "Real Sociedad de Fútbol",
    "partidos": 92,
    "pct_over25": 55,
    "pct_btts": 55,
    "racha_over25": 4,
    "racha_btts": 1
-  },
-  {
-   "equipo": "Club Atlético de Madrid",
-   "partidos": 91,
-   "pct_over25": 52,
-   "pct_btts": 48,
-   "racha_over25": 4,
-   "racha_btts": 2
   },
   {
    "equipo": "RC Celta de Vigo",
@@ -73,6 +73,22 @@
    "racha_btts": 3
   },
   {
+   "equipo": "Getafe CF",
+   "partidos": 91,
+   "pct_over25": 32,
+   "pct_btts": 34,
+   "racha_over25": 1,
+   "racha_btts": 0
+  },
+  {
+   "equipo": "Real Betis Balompié",
+   "partidos": 91,
+   "pct_over25": 52,
+   "pct_btts": 67,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Sevilla FC",
    "partidos": 90,
    "pct_over25": 49,
@@ -85,6 +101,14 @@
    "partidos": 38,
    "pct_over25": 42,
    "pct_btts": 45,
+   "racha_over25": 1,
+   "racha_btts": 0
+  },
+  {
+   "equipo": "Valencia CF",
+   "partidos": 91,
+   "pct_over25": 44,
+   "pct_btts": 53,
    "racha_over25": 1,
    "racha_btts": 0
   },
@@ -145,22 +169,6 @@
    "racha_btts": 2
   },
   {
-   "equipo": "Getafe CF",
-   "partidos": 90,
-   "pct_over25": 31,
-   "pct_btts": 34,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "Real Betis Balompié",
-   "partidos": 90,
-   "pct_over25": 51,
-   "pct_btts": 67,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Girona FC",
    "partidos": 76,
    "pct_over25": 50,
@@ -183,14 +191,6 @@
    "pct_btts": 57,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Valencia CF",
-   "partidos": 90,
-   "pct_over25": 43,
-   "pct_btts": 53,
-   "racha_over25": 0,
-   "racha_btts": 1
   },
   {
    "equipo": "Real Madrid CF",
