@@ -65,12 +65,28 @@
    "racha_btts": 3
   },
   {
+   "equipo": "Sevilla FC",
+   "partidos": 91,
+   "pct_over25": 49,
+   "pct_btts": 59,
+   "racha_over25": 2,
+   "racha_btts": 3
+  },
+  {
    "equipo": "Levante UD",
    "partidos": 53,
    "pct_over25": 49,
    "pct_btts": 55,
    "racha_over25": 2,
    "racha_btts": 3
+  },
+  {
+   "equipo": "Málaga CF",
+   "partidos": 15,
+   "pct_over25": 47,
+   "pct_btts": 67,
+   "racha_over25": 2,
+   "racha_btts": 2
   },
   {
    "equipo": "Getafe CF",
@@ -87,14 +103,6 @@
    "pct_btts": 67,
    "racha_over25": 1,
    "racha_btts": 1
-  },
-  {
-   "equipo": "Sevilla FC",
-   "partidos": 90,
-   "pct_over25": 49,
-   "pct_btts": 59,
-   "racha_over25": 1,
-   "racha_btts": 2
   },
   {
    "equipo": "CD Leganés",
@@ -151,14 +159,6 @@
    "pct_btts": 32,
    "racha_over25": 1,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Málaga CF",
-   "partidos": 14,
-   "pct_over25": 43,
-   "pct_btts": 64,
-   "racha_over25": 1,
-   "racha_btts": 1
   },
   {
    "equipo": "Athletic Club",
