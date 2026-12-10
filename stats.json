@@ -73,6 +73,14 @@
    "racha_btts": 3
   },
   {
+   "equipo": "Rayo Vallecano de Madrid",
+   "partidos": 91,
+   "pct_over25": 44,
+   "pct_btts": 53,
+   "racha_over25": 2,
+   "racha_btts": 0
+  },
+  {
    "equipo": "Levante UD",
    "partidos": 53,
    "pct_over25": 49,
@@ -87,6 +95,14 @@
    "pct_btts": 67,
    "racha_over25": 2,
    "racha_btts": 2
+  },
+  {
+   "equipo": "Athletic Club",
+   "partidos": 91,
+   "pct_over25": 43,
+   "pct_btts": 51,
+   "racha_over25": 1,
+   "racha_btts": 0
   },
   {
    "equipo": "Getafe CF",
@@ -121,14 +137,6 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Rayo Vallecano de Madrid",
-   "partidos": 90,
-   "pct_over25": 43,
-   "pct_btts": 53,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
    "equipo": "RCD Mallorca",
    "partidos": 76,
    "pct_over25": 51,
@@ -159,14 +167,6 @@
    "pct_btts": 32,
    "racha_over25": 1,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Athletic Club",
-   "partidos": 90,
-   "pct_over25": 42,
-   "pct_btts": 51,
-   "racha_over25": 0,
-   "racha_btts": 2
   },
   {
    "equipo": "Girona FC",
