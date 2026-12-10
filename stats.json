@@ -422,11 +422,11 @@
   },
   {
    "equipo": "Real Madrid CF",
-   "partidos": 33,
+   "partidos": 34,
    "pct_over25": 85,
-   "pct_btts": 73,
-   "racha_over25": 10,
-   "racha_btts": 8
+   "pct_btts": 74,
+   "racha_over25": 11,
+   "racha_btts": 9
   },
   {
    "equipo": "FC Barcelona",
@@ -438,11 +438,11 @@
   },
   {
    "equipo": "Liverpool FC",
-   "partidos": 27,
-   "pct_over25": 59,
-   "pct_btts": 41,
-   "racha_over25": 5,
-   "racha_btts": 0
+   "partidos": 28,
+   "pct_over25": 61,
+   "pct_btts": 43,
+   "racha_over25": 6,
+   "racha_btts": 1
   },
   {
    "equipo": "FC Red Bull Salzburg",
@@ -493,6 +493,14 @@
    "racha_btts": 4
   },
   {
+   "equipo": "Racing Club de Lens",
+   "partidos": 6,
+   "pct_over25": 83,
+   "pct_btts": 50,
+   "racha_over25": 4,
+   "racha_btts": 0
+  },
+  {
    "equipo": "Stade Brestois 29",
    "partidos": 10,
    "pct_over25": 70,
@@ -525,26 +533,10 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Racing Club de Lens",
-   "partidos": 5,
-   "pct_over25": 80,
-   "pct_btts": 60,
-   "racha_over25": 3,
-   "racha_btts": 2
-  },
-  {
    "equipo": "Juventus FC",
    "partidos": 20,
    "pct_over25": 45,
    "pct_btts": 55,
-   "racha_over25": 2,
-   "racha_btts": 2
-  },
-  {
-   "equipo": "PSV",
-   "partidos": 25,
-   "pct_over25": 68,
-   "pct_btts": 80,
    "racha_over25": 2,
    "racha_btts": 2
   },
@@ -597,10 +589,18 @@
    "racha_btts": 2
   },
   {
-   "equipo": "Lille OSC",
-   "partidos": 15,
-   "pct_over25": 67,
-   "pct_btts": 73,
+   "equipo": "FK Shakhtar Donetsk",
+   "partidos": 14,
+   "pct_over25": 50,
+   "pct_btts": 43,
+   "racha_over25": 1,
+   "racha_btts": 0
+  },
+  {
+   "equipo": "FC Internazionale Milano",
+   "partidos": 31,
+   "pct_over25": 61,
+   "pct_btts": 42,
    "racha_over25": 1,
    "racha_btts": 1
   },
@@ -611,6 +611,22 @@
    "pct_btts": 25,
    "racha_over25": 1,
    "racha_btts": 1
+  },
+  {
+   "equipo": "Borussia Dortmund",
+   "partidos": 30,
+   "pct_over25": 73,
+   "pct_btts": 63,
+   "racha_over25": 1,
+   "racha_btts": 4
+  },
+  {
+   "equipo": "ŠK Slovan Bratislava",
+   "partidos": 14,
+   "pct_over25": 86,
+   "pct_btts": 50,
+   "racha_over25": 1,
+   "racha_btts": 0
   },
   {
    "equipo": "Feyenoord Rotterdam",
@@ -629,6 +645,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "Arsenal FC",
+   "partidos": 35,
+   "pct_over25": 57,
+   "pct_btts": 46,
+   "racha_over25": 1,
+   "racha_btts": 4
+  },
+  {
    "equipo": "Villarreal CF",
    "partidos": 14,
    "pct_over25": 71,
@@ -643,6 +667,14 @@
    "pct_btts": 50,
    "racha_over25": 1,
    "racha_btts": 1
+  },
+  {
+   "equipo": "FK Bodø/Glimt",
+   "partidos": 18,
+   "pct_over25": 78,
+   "pct_btts": 56,
+   "racha_over25": 1,
+   "racha_btts": 0
   },
   {
    "equipo": "Paphos FC",
@@ -685,10 +717,34 @@
    "racha_btts": 1
   },
   {
+   "equipo": "LASK Linz",
+   "partidos": 6,
+   "pct_over25": 67,
+   "pct_btts": 50,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
+   "equipo": "FC Porto",
+   "partidos": 6,
+   "pct_over25": 50,
+   "pct_btts": 50,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Viking FK",
    "partidos": 6,
    "pct_over25": 83,
    "pct_btts": 83,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
+   "equipo": "Fenerbahçe SK",
+   "partidos": 6,
+   "pct_over25": 67,
+   "pct_btts": 67,
    "racha_over25": 1,
    "racha_btts": 1
   },
@@ -709,6 +765,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "PSV",
+   "partidos": 26,
+   "pct_over25": 65,
+   "pct_btts": 81,
+   "racha_over25": 0,
+   "racha_btts": 3
+  },
+  {
    "equipo": "Sporting Clube de Portugal",
    "partidos": 28,
    "pct_over25": 61,
@@ -717,10 +781,18 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Lille OSC",
+   "partidos": 16,
+   "pct_over25": 62,
+   "pct_btts": 69,
+   "racha_over25": 0,
+   "racha_btts": 0
+  },
+  {
    "equipo": "VfB Stuttgart",
-   "partidos": 13,
-   "pct_over25": 54,
-   "pct_btts": 62,
+   "partidos": 14,
+   "pct_over25": 50,
+   "pct_btts": 57,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -741,26 +813,10 @@
    "racha_btts": 2
   },
   {
-   "equipo": "FK Shakhtar Donetsk",
-   "partidos": 13,
-   "pct_over25": 46,
-   "pct_btts": 46,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
    "equipo": "AC Sparta Praha",
    "partidos": 8,
    "pct_over25": 62,
    "pct_btts": 38,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "FC Internazionale Milano",
-   "partidos": 30,
-   "pct_over25": 60,
-   "pct_btts": 40,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -773,28 +829,12 @@
    "racha_btts": 2
   },
   {
-   "equipo": "Borussia Dortmund",
-   "partidos": 29,
-   "pct_over25": 72,
-   "pct_btts": 62,
-   "racha_over25": 0,
-   "racha_btts": 3
-  },
-  {
    "equipo": "Celtic FC",
    "partidos": 10,
    "pct_over25": 50,
    "pct_btts": 70,
    "racha_over25": 0,
    "racha_btts": 3
-  },
-  {
-   "equipo": "ŠK Slovan Bratislava",
-   "partidos": 13,
-   "pct_over25": 85,
-   "pct_btts": 54,
-   "racha_over25": 0,
-   "racha_btts": 0
   },
   {
    "equipo": "Bayer 04 Leverkusen",
@@ -821,20 +861,12 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Arsenal FC",
-   "partidos": 34,
-   "pct_over25": 56,
-   "pct_btts": 44,
-   "racha_over25": 0,
-   "racha_btts": 3
-  },
-  {
    "equipo": "Club Atlético de Madrid",
-   "partidos": 31,
-   "pct_over25": 74,
-   "pct_btts": 74,
+   "partidos": 32,
+   "pct_over25": 72,
+   "pct_btts": 75,
    "racha_over25": 0,
-   "racha_btts": 0
+   "racha_btts": 1
   },
   {
    "equipo": "RB Leipzig",
@@ -849,14 +881,6 @@
    "partidos": 8,
    "pct_over25": 62,
    "pct_btts": 38,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "FK Bodø/Glimt",
-   "partidos": 17,
-   "pct_over25": 76,
-   "pct_btts": 59,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -877,34 +901,10 @@
    "racha_btts": 0
   },
   {
-   "equipo": "LASK Linz",
-   "partidos": 5,
-   "pct_over25": 60,
-   "pct_btts": 40,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "FC Porto",
-   "partidos": 5,
-   "pct_over25": 40,
-   "pct_btts": 40,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Real Betis Balompié",
-   "partidos": 5,
-   "pct_over25": 60,
-   "pct_btts": 60,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
-   "equipo": "Fenerbahçe SK",
-   "partidos": 5,
-   "pct_over25": 60,
-   "pct_btts": 60,
+   "partidos": 6,
+   "pct_over25": 50,
+   "pct_btts": 50,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -926,9 +926,9 @@
   },
   {
    "equipo": "Como 1907",
-   "partidos": 5,
-   "pct_over25": 80,
-   "pct_btts": 80,
+   "partidos": 6,
+   "pct_over25": 67,
+   "pct_btts": 67,
    "racha_over25": 0,
    "racha_btts": 0
   }

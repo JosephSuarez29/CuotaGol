@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T01:19+00:00",
+ "generado": "2026-12-10T11:12+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
@@ -339,9 +339,9 @@
    "visitante": "Leeds United",
    "forma_local": [
     "G",
-    "G",
     "E",
     "G",
+    "P",
     "P"
    ],
    "forma_visita": [
@@ -873,11 +873,11 @@
    "local": "Real Betis",
    "visitante": "Santander",
    "forma_local": [
-    "G",
     "E",
     "G",
     "P",
-    "G"
+    "G",
+    "E"
    ],
    "forma_visita": [
     "P",
@@ -951,9 +951,9 @@
    "forma_local": [
     "G",
     "G",
-    "G",
     "P",
-    "P"
+    "P",
+    "E"
    ],
    "forma_visita": [
     "G",
@@ -1268,7 +1268,7 @@
     "E",
     "E",
     "E",
-    "E"
+    "P"
    ],
    "forma_visita": [
     "G",
@@ -1771,10 +1771,10 @@
    "visitante": "Osasuna",
    "forma_local": [
     "G",
-    "G",
     "P",
     "G",
-    "E"
+    "E",
+    "G"
    ],
    "forma_visita": [
     "P",
@@ -2052,6 +2052,300 @@
  ],
  "recientes": [
   {
+   "id": 575280,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "Arsenal",
+   "visitante": "Real Madrid",
+   "forma_local": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ],
+   "forma_visita": [
+    "G",
+    "G",
+    "P",
+    "G",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 16,
+     "o25": 50,
+     "btts": 25,
+     "gf": 2.1,
+     "gc": 0.4
+    },
+    "visita": {
+     "n": 16,
+     "o25": 75,
+     "btts": 56,
+     "gf": 2.3,
+     "gc": 1.9
+    }
+   },
+   "marcador": "2-4"
+  },
+  {
+   "id": 575286,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "Dortmund",
+   "visitante": "Inter",
+   "forma_local": [
+    "G",
+    "P",
+    "G",
+    "G",
+    "E"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 14,
+     "o25": 64,
+     "btts": 64,
+     "gf": 2.4,
+     "gc": 1.1
+    },
+    "visita": {
+     "n": 15,
+     "o25": 53,
+     "btts": 33,
+     "gf": 1.5,
+     "gc": 1.1
+    }
+   },
+   "marcador": "2-1"
+  },
+  {
+   "id": 575290,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "PSV",
+   "visitante": "Atleti",
+   "forma_local": [
+    "E",
+    "P",
+    "G",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "G",
+    "G",
+    "G",
+    "P",
+    "P"
+   ],
+   "cruces": [
+    {
+     "mercado": "o25",
+     "titulo": "Más de 2.5 goles",
+     "nivel": "fuerte",
+     "local_pct": 83,
+     "local_n": 12,
+     "visita_pct": 73,
+     "visita_n": 15,
+     "cumplido": false
+    },
+    {
+     "mercado": "btts",
+     "titulo": "Ambos anotan",
+     "nivel": "moderado",
+     "local_pct": 92,
+     "local_n": 12,
+     "visita_pct": 67,
+     "visita_n": 15,
+     "cumplido": true
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 12,
+     "o25": 83,
+     "btts": 92,
+     "gf": 2.2,
+     "gc": 2.2
+    },
+    "visita": {
+     "n": 15,
+     "o25": 73,
+     "btts": 67,
+     "gf": 1.9,
+     "gc": 1.9
+    }
+   },
+   "marcador": "1-1"
+  },
+  {
+   "id": 575295,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "Liverpool",
+   "visitante": "Porto",
+   "forma_local": [
+    "G",
+    "G",
+    "E",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "P",
+    "G",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 13,
+     "o25": 69,
+     "btts": 46,
+     "gf": 2.5,
+     "gc": 1.4
+    },
+    "visita": {
+     "n": 2,
+     "o25": 50,
+     "btts": 50,
+     "gf": 1.5,
+     "gc": 1.5
+    }
+   },
+   "marcador": "1-2"
+  },
+  {
+   "id": 575315,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "RC Lens",
+   "visitante": "Bodø/Glimt",
+   "forma_local": [
+    "G",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "G",
+    "P",
+    "E",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 50,
+     "btts": 50,
+     "gf": 0.5,
+     "gc": 5.5
+    },
+    "visita": {
+     "n": 8,
+     "o25": 100,
+     "btts": 75,
+     "gf": 1.5,
+     "gc": 2.9
+    }
+   },
+   "marcador": "4-0"
+  },
+  {
+   "id": 575317,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "LASK",
+   "visitante": "Fenerbahçe",
+   "forma_local": [
+    "P",
+    "P",
+    "G",
+    "G",
+    "P"
+   ],
+   "forma_visita": [
+    "E",
+    "P",
+    "E",
+    "G",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 100,
+     "btts": 50,
+     "gf": 3.5,
+     "gc": 3.0
+    },
+    "visita": {
+     "n": 2,
+     "o25": 50,
+     "btts": 0,
+     "gf": 0.5,
+     "gc": 3.0
+    }
+   },
+   "marcador": "2-2"
+  },
+  {
+   "id": 575322,
+   "liga": "CL",
+   "fecha": "2026-12-09T20:00:00Z",
+   "local": "Stuttgart",
+   "visitante": "Lille",
+   "forma_local": [
+    "G",
+    "G",
+    "E",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "P",
+    "E",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 50,
+     "btts": 83,
+     "gf": 1.8,
+     "gc": 1.7
+    },
+    "visita": {
+     "n": 7,
+     "o25": 57,
+     "btts": 57,
+     "gf": 1.0,
+     "gc": 1.4
+    }
+   },
+   "marcador": "0-1"
+  },
+  {
    "id": 564698,
    "liga": "PD",
    "fecha": "2026-12-09T19:00:00Z",
@@ -2113,6 +2407,84 @@
     }
    },
    "marcador": "0-5"
+  },
+  {
+   "id": 575422,
+   "liga": "CL",
+   "fecha": "2026-12-09T17:45:00Z",
+   "local": "Real Betis",
+   "visitante": "Como 1907",
+   "forma_local": [
+    "G",
+    "E",
+    "G",
+    "P",
+    "G"
+   ],
+   "forma_visita": [
+    "G",
+    "P",
+    "G",
+    "G",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 2,
+     "o25": 50,
+     "btts": 50,
+     "gf": 2.0,
+     "gc": 1.0
+    },
+    "visita": {
+     "n": 2,
+     "o25": 100,
+     "btts": 100,
+     "gf": 5.5,
+     "gc": 2.0
+    }
+   },
+   "marcador": "0-0"
+  },
+  {
+   "id": 575423,
+   "liga": "CL",
+   "fecha": "2026-12-09T17:45:00Z",
+   "local": "Sl. Bratislava",
+   "visitante": "Shaktar",
+   "forma_local": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "E",
+    "G",
+    "P",
+    "P",
+    "P"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 6,
+     "o25": 83,
+     "btts": 50,
+     "gf": 0.7,
+     "gc": 3.2
+    },
+    "visita": {
+     "n": 6,
+     "o25": 33,
+     "btts": 50,
+     "gf": 0.7,
+     "gc": 1.5
+    }
+   },
+   "marcador": "0-3"
   },
   {
    "id": 575415,
