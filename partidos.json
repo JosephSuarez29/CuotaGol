@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T11:12+00:00",
+ "generado": "2026-12-11T04:12+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
@@ -4150,69 +4150,6 @@
     }
    },
    "marcador": "2-2"
-  },
-  {
-   "id": 560662,
-   "liga": "PL",
-   "fecha": "2026-12-03T20:00:00Z",
-   "local": "Tottenham",
-   "visitante": "Fulham",
-   "forma_local": [
-    "G",
-    "G",
-    "P",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "G",
-    "E",
-    "E",
-    "E",
-    "P"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 44,
-     "o25": 64,
-     "btts": 66,
-     "gf": 1.5,
-     "gc": 1.6,
-     "rem": 14.2,
-     "rem_c": 12.0,
-     "pta": 4.8,
-     "pta_c": 4.3,
-     "esq": 6.9,
-     "esq_c": 5.0,
-     "fal": 12.3,
-     "fal_c": 11.7,
-     "tar": 2.1,
-     "tar_c": 2.0,
-     "esq_t": 11.9,
-     "n_x": 46
-    },
-    "visita": {
-     "n": 44,
-     "o25": 45,
-     "btts": 59,
-     "gf": 1.1,
-     "gc": 1.4,
-     "rem": 12.2,
-     "rem_c": 12.7,
-     "pta": 3.7,
-     "pta_c": 4.2,
-     "esq": 5.0,
-     "esq_c": 5.1,
-     "fal": 11.4,
-     "fal_c": 9.2,
-     "tar": 2.3,
-     "tar_c": 1.4,
-     "esq_t": 10.1,
-     "n_x": 46
-    }
-   },
-   "marcador": "1-1"
   }
  ]
 }
