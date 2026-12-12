@@ -1,116 +1,11 @@
 {
- "generado": "2026-12-11T11:59+00:00",
+ "generado": "2026-12-12T03:59+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 564783,
-   "liga": "PD",
-   "fecha": "2026-12-11T20:00:00Z",
-   "local": "Elche",
-   "visitante": "Sevilla FC",
-   "forma_local": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "E",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 26,
-     "o25": 54,
-     "btts": 54,
-     "gf": 1.4,
-     "gc": 1.4,
-     "rem": 13.2,
-     "rem_c": 12.7,
-     "pta": 4.5,
-     "pta_c": 4.4,
-     "esq": 4.9,
-     "esq_c": 3.6,
-     "fal": 13.5,
-     "fal_c": 13.8,
-     "tar": 2.2,
-     "tar_c": 2.2,
-     "esq_t": 8.5,
-     "n_x": 26
-    },
-    "visita": {
-     "n": 45,
-     "o25": 58,
-     "btts": 62,
-     "gf": 1.4,
-     "gc": 1.8,
-     "rem": 11.1,
-     "rem_c": 11.8,
-     "pta": 3.9,
-     "pta_c": 4.9,
-     "esq": 4.5,
-     "esq_c": 4.8,
-     "fal": 13.7,
-     "fal_c": 11.4,
-     "tar": 2.6,
-     "tar_c": 1.8,
-     "esq_t": 9.3,
-     "n_x": 45
-    }
-   },
-   "modelo": {
-    "lam_l": 1.63,
-    "lam_v": 1.48,
-    "p1": 41,
-    "px": 24,
-    "p2": 35,
-    "o15": 82,
-    "o25": 60,
-    "o35": 38,
-    "btts": 62,
-    "pc0_l": 23,
-    "pc0_v": 20
-   },
-   "h2h": {
-    "todos": {
-     "vl": 1,
-     "e": 4,
-     "vv": 3,
-     "gl": 8,
-     "gv": 14,
-     "o15": 8,
-     "o25": 4,
-     "o35": 2,
-     "btts": 5,
-     "pc0_l": 0,
-     "pc0_v": 3,
-     "n": 8
-    },
-    "ult5": {
-     "vl": 0,
-     "e": 3,
-     "vv": 2,
-     "gl": 5,
-     "gv": 10,
-     "o15": 5,
-     "o25": 3,
-     "o35": 2,
-     "btts": 3,
-     "pc0_l": 0,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 564782,
    "liga": "PD",
@@ -4087,69 +3982,6 @@
     }
    },
    "marcador": "3-0"
-  },
-  {
-   "id": 564770,
-   "liga": "PD",
-   "fecha": "2026-12-04T20:00:00Z",
-   "local": "Alavés",
-   "visitante": "Espanyol",
-   "forma_local": [
-    "E",
-    "P",
-    "E",
-    "G",
-    "G"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "E",
-    "G",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 45,
-     "o25": 40,
-     "btts": 53,
-     "gf": 1.2,
-     "gc": 1.1,
-     "rem": 12.3,
-     "rem_c": 10.7,
-     "pta": 4.2,
-     "pta_c": 3.6,
-     "esq": 5.8,
-     "esq_c": 4.6,
-     "fal": 14.8,
-     "fal_c": 13.3,
-     "tar": 2.4,
-     "tar_c": 2.7,
-     "esq_t": 10.4,
-     "n_x": 46
-    },
-    "visita": {
-     "n": 45,
-     "o25": 49,
-     "btts": 56,
-     "gf": 1.0,
-     "gc": 1.5,
-     "rem": 10.3,
-     "rem_c": 16.1,
-     "pta": 3.0,
-     "pta_c": 6.0,
-     "esq": 3.8,
-     "esq_c": 5.9,
-     "fal": 13.9,
-     "fal_c": 12.0,
-     "tar": 2.6,
-     "tar_c": 2.2,
-     "esq_t": 9.8,
-     "n_x": 46
-    }
-   },
-   "marcador": "2-2"
   }
  ]
 }
