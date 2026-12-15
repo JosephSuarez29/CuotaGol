@@ -380,11 +380,11 @@
   },
   {
    "equipo": "Tottenham Hotspur FC",
-   "partidos": 90,
-   "pct_over25": 57,
-   "pct_btts": 57,
+   "partidos": 91,
+   "pct_over25": 56,
+   "pct_btts": 56,
    "racha_over25": 0,
-   "racha_btts": 2
+   "racha_btts": 0
   },
   {
    "equipo": "Burnley FC",
@@ -404,9 +404,9 @@
   },
   {
    "equipo": "Hull City AFC",
-   "partidos": 14,
-   "pct_over25": 36,
-   "pct_btts": 50,
+   "partidos": 15,
+   "pct_over25": 33,
+   "pct_btts": 47,
    "racha_over25": 0,
    "racha_btts": 0
   }
