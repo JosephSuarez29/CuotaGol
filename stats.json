@@ -25,14 +25,6 @@
    "racha_btts": 4
   },
   {
-   "equipo": "RC Celta de Vigo",
-   "partidos": 91,
-   "pct_over25": 53,
-   "pct_btts": 63,
-   "racha_over25": 3,
-   "racha_btts": 3
-  },
-  {
    "equipo": "Levante UD",
    "partidos": 54,
    "pct_over25": 50,
@@ -97,14 +89,6 @@
    "racha_btts": 0
   },
   {
-   "equipo": "RCD Espanyol de Barcelona",
-   "partidos": 91,
-   "pct_over25": 45,
-   "pct_btts": 56,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
    "equipo": "Real Oviedo",
    "partidos": 38,
    "pct_over25": 39,
@@ -145,6 +129,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "RC Celta de Vigo",
+   "partidos": 92,
+   "pct_over25": 52,
+   "pct_btts": 63,
+   "racha_over25": 0,
+   "racha_btts": 4
+  },
+  {
    "equipo": "UD Las Palmas",
    "partidos": 38,
    "pct_over25": 50,
@@ -175,6 +167,14 @@
    "pct_btts": 52,
    "racha_over25": 0,
    "racha_btts": 0
+  },
+  {
+   "equipo": "RCD Espanyol de Barcelona",
+   "partidos": 92,
+   "pct_over25": 45,
+   "pct_btts": 57,
+   "racha_over25": 0,
+   "racha_btts": 2
   },
   {
    "equipo": "Villarreal CF",
