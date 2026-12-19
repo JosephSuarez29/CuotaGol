@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:38+00:00",
+ "generado": "2026-12-19T01:59+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
@@ -3270,69 +3270,6 @@
     }
    },
    "marcador": "3-3"
-  },
-  {
-   "id": 564783,
-   "liga": "PD",
-   "fecha": "2026-12-11T20:00:00Z",
-   "local": "Elche",
-   "visitante": "Sevilla FC",
-   "forma_local": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "E",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 26,
-     "o25": 54,
-     "btts": 54,
-     "gf": 1.4,
-     "gc": 1.4,
-     "rem": 13.3,
-     "rem_c": 12.6,
-     "pta": 4.4,
-     "pta_c": 4.3,
-     "esq": 4.9,
-     "esq_c": 3.5,
-     "fal": 13.6,
-     "fal_c": 13.8,
-     "tar": 2.2,
-     "tar_c": 2.2,
-     "esq_t": 8.4,
-     "n_x": 27
-    },
-    "visita": {
-     "n": 45,
-     "o25": 58,
-     "btts": 62,
-     "gf": 1.4,
-     "gc": 1.8,
-     "rem": 11.0,
-     "rem_c": 11.9,
-     "pta": 3.9,
-     "pta_c": 4.8,
-     "esq": 4.4,
-     "esq_c": 4.8,
-     "fal": 13.7,
-     "fal_c": 11.5,
-     "tar": 2.5,
-     "tar_c": 1.8,
-     "esq_t": 9.2,
-     "n_x": 46
-    }
-   },
-   "marcador": "0-0"
   }
  ]
 }
