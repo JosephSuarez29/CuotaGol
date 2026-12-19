@@ -49,6 +49,14 @@
    "racha_btts": 1
   },
   {
+   "equipo": "Sevilla FC",
+   "partidos": 93,
+   "pct_over25": 49,
+   "pct_btts": 58,
+   "racha_over25": 1,
+   "racha_btts": 0
+  },
+  {
    "equipo": "CA Osasuna",
    "partidos": 92,
    "pct_over25": 46,
@@ -93,6 +101,14 @@
    "partidos": 38,
    "pct_over25": 39,
    "pct_btts": 32,
+   "racha_over25": 1,
+   "racha_btts": 0
+  },
+  {
+   "equipo": "Real Racing Club de Santander",
+   "partidos": 17,
+   "pct_over25": 82,
+   "pct_btts": 71,
    "racha_over25": 1,
    "racha_btts": 0
   },
@@ -145,14 +161,6 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Sevilla FC",
-   "partidos": 92,
-   "pct_over25": 49,
-   "pct_btts": 59,
-   "racha_over25": 0,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Real Sociedad de Fútbol",
    "partidos": 93,
    "pct_over25": 55,
@@ -191,14 +199,6 @@
    "pct_btts": 65,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Real Racing Club de Santander",
-   "partidos": 16,
-   "pct_over25": 81,
-   "pct_btts": 75,
-   "racha_over25": 0,
-   "racha_btts": 5
   },
   {
    "equipo": "RC Deportivo La Coruña",
@@ -259,6 +259,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Newcastle United FC",
+   "partidos": 92,
+   "pct_over25": 61,
+   "pct_btts": 58,
+   "racha_over25": 2,
+   "racha_btts": 1
+  },
+  {
    "equipo": "West Ham United FC",
    "partidos": 76,
    "pct_over25": 55,
@@ -291,14 +299,6 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Newcastle United FC",
-   "partidos": 91,
-   "pct_over25": 60,
-   "pct_btts": 57,
-   "racha_over25": 1,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Southampton FC",
    "partidos": 38,
    "pct_over25": 61,
@@ -319,6 +319,14 @@
    "partidos": 91,
    "pct_over25": 55,
    "pct_btts": 62,
+   "racha_over25": 1,
+   "racha_btts": 1
+  },
+  {
+   "equipo": "Brentford FC",
+   "partidos": 92,
+   "pct_over25": 55,
+   "pct_btts": 59,
    "racha_over25": 1,
    "racha_btts": 1
   },
@@ -361,14 +369,6 @@
    "pct_btts": 53,
    "racha_over25": 0,
    "racha_btts": 2
-  },
-  {
-   "equipo": "Brentford FC",
-   "partidos": 91,
-   "pct_over25": 55,
-   "pct_btts": 58,
-   "racha_over25": 0,
-   "racha_btts": 0
   },
   {
    "equipo": "Leicester City FC",
