@@ -33,6 +33,22 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Athletic Club",
+   "partidos": 93,
+   "pct_over25": 43,
+   "pct_btts": 52,
+   "racha_over25": 1,
+   "racha_btts": 2
+  },
+  {
+   "equipo": "Real Betis Balompié",
+   "partidos": 93,
+   "pct_over25": 52,
+   "pct_btts": 68,
+   "racha_over25": 1,
+   "racha_btts": 3
+  },
+  {
    "equipo": "Sevilla FC",
    "partidos": 93,
    "pct_over25": 49,
@@ -113,28 +129,12 @@
    "racha_btts": 0
   },
   {
-   "equipo": "Athletic Club",
-   "partidos": 92,
-   "pct_over25": 42,
-   "pct_btts": 51,
-   "racha_over25": 0,
-   "racha_btts": 1
-  },
-  {
    "equipo": "Getafe CF",
    "partidos": 93,
    "pct_over25": 31,
    "pct_btts": 33,
    "racha_over25": 0,
    "racha_btts": 0
-  },
-  {
-   "equipo": "Real Betis Balompié",
-   "partidos": 92,
-   "pct_over25": 51,
-   "pct_btts": 67,
-   "racha_over25": 0,
-   "racha_btts": 2
   },
   {
    "equipo": "Girona FC",
@@ -227,28 +227,12 @@
    "racha_btts": 7
   },
   {
-   "equipo": "Chelsea FC",
-   "partidos": 91,
-   "pct_over25": 63,
-   "pct_btts": 60,
-   "racha_over25": 5,
-   "racha_btts": 1
-  },
-  {
    "equipo": "Everton FC",
    "partidos": 92,
    "pct_over25": 42,
    "pct_btts": 48,
    "racha_over25": 4,
    "racha_btts": 5
-  },
-  {
-   "equipo": "Aston Villa FC",
-   "partidos": 91,
-   "pct_over25": 59,
-   "pct_btts": 59,
-   "racha_over25": 4,
-   "racha_btts": 0
   },
   {
    "equipo": "Ipswich Town FC",
@@ -385,6 +369,22 @@
    "pct_btts": 62,
    "racha_over25": 0,
    "racha_btts": 2
+  },
+  {
+   "equipo": "Aston Villa FC",
+   "partidos": 92,
+   "pct_over25": 59,
+   "pct_btts": 59,
+   "racha_over25": 0,
+   "racha_btts": 0
+  },
+  {
+   "equipo": "Chelsea FC",
+   "partidos": 92,
+   "pct_over25": 62,
+   "pct_btts": 60,
+   "racha_over25": 0,
+   "racha_btts": 0
   },
   {
    "equipo": "Leicester City FC",
