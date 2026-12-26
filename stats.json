@@ -339,14 +339,6 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Leeds United FC",
-   "partidos": 54,
-   "pct_over25": 50,
-   "pct_btts": 54,
-   "racha_over25": 1,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Hull City AFC",
    "partidos": 16,
    "pct_over25": 38,
@@ -372,9 +364,9 @@
   },
   {
    "equipo": "Aston Villa FC",
-   "partidos": 92,
-   "pct_over25": 59,
-   "pct_btts": 59,
+   "partidos": 93,
+   "pct_over25": 58,
+   "pct_btts": 58,
    "racha_over25": 0,
    "racha_btts": 0
   },
@@ -401,6 +393,14 @@
    "pct_btts": 58,
    "racha_over25": 0,
    "racha_btts": 1
+  },
+  {
+   "equipo": "Leeds United FC",
+   "partidos": 55,
+   "pct_over25": 49,
+   "pct_btts": 53,
+   "racha_over25": 0,
+   "racha_btts": 0
   },
   {
    "equipo": "Coventry City FC",
