@@ -291,22 +291,6 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Chelsea FC",
-   "partidos": 93,
-   "pct_over25": 62,
-   "pct_btts": 60,
-   "racha_over25": 1,
-   "racha_btts": 1
-  },
-  {
-   "equipo": "Coventry City FC",
-   "partidos": 17,
-   "pct_over25": 65,
-   "pct_btts": 47,
-   "racha_over25": 1,
-   "racha_btts": 2
-  },
-  {
    "equipo": "Ipswich Town FC",
    "partidos": 55,
    "pct_over25": 60,
@@ -363,6 +347,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Chelsea FC",
+   "partidos": 92,
+   "pct_over25": 62,
+   "pct_btts": 60,
+   "racha_over25": 0,
+   "racha_btts": 0
+  },
+  {
    "equipo": "Leicester City FC",
    "partidos": 38,
    "pct_over25": 61,
@@ -401,6 +393,14 @@
    "pct_btts": 53,
    "racha_over25": 0,
    "racha_btts": 0
+  },
+  {
+   "equipo": "Coventry City FC",
+   "partidos": 16,
+   "pct_over25": 62,
+   "pct_btts": 44,
+   "racha_over25": 0,
+   "racha_btts": 1
   },
   {
    "equipo": "Hull City AFC",

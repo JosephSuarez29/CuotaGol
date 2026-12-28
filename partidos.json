@@ -1,116 +1,11 @@
 {
- "generado": "2026-12-27T17:17+00:00",
+ "generado": "2026-12-28T02:45+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 560704,
-   "liga": "PL",
-   "fecha": "2026-12-27T19:00:00Z",
-   "local": "Crystal Palace",
-   "visitante": "Arsenal",
-   "forma_local": [
-    "P",
-    "P",
-    "E",
-    "G",
-    "E"
-   ],
-   "forma_visita": [
-    "E",
-    "E",
-    "P",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 45,
-     "o25": 53,
-     "btts": 62,
-     "gf": 1.2,
-     "gc": 1.5,
-     "rem": 13.6,
-     "rem_c": 12.3,
-     "pta": 4.4,
-     "pta_c": 4.5,
-     "esq": 4.4,
-     "esq_c": 5.4,
-     "fal": 10.4,
-     "fal_c": 11.3,
-     "tar": 1.8,
-     "tar_c": 2.3,
-     "esq_t": 9.8,
-     "n_x": 45
-    },
-    "visita": {
-     "n": 46,
-     "o25": 39,
-     "btts": 52,
-     "gf": 1.6,
-     "gc": 0.9,
-     "rem": 12.5,
-     "rem_c": 10.6,
-     "pta": 4.4,
-     "pta_c": 3.2,
-     "esq": 5.3,
-     "esq_c": 3.8,
-     "fal": 10.7,
-     "fal_c": 11.5,
-     "tar": 1.8,
-     "tar_c": 2.1,
-     "esq_t": 9.2,
-     "n_x": 46
-    }
-   },
-   "modelo": {
-    "lam_l": 0.81,
-    "lam_v": 1.69,
-    "p1": 18,
-    "px": 24,
-    "p2": 58,
-    "o15": 71,
-    "o25": 46,
-    "o35": 24,
-    "btts": 45,
-    "pc0_l": 19,
-    "pc0_v": 44
-   },
-   "h2h": {
-    "todos": {
-     "vl": 2,
-     "e": 6,
-     "vv": 10,
-     "gl": 22,
-     "gv": 41,
-     "o15": 15,
-     "o25": 13,
-     "o35": 11,
-     "btts": 12,
-     "pc0_l": 2,
-     "pc0_v": 5,
-     "n": 18
-    },
-    "ult5": {
-     "vl": 0,
-     "e": 1,
-     "vv": 4,
-     "gl": 4,
-     "gv": 15,
-     "o15": 4,
-     "o25": 4,
-     "o35": 3,
-     "btts": 3,
-     "pc0_l": 0,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 560716,
    "liga": "PL",
@@ -355,7 +250,7 @@
    },
    "modelo": {
     "lam_l": 1.1,
-    "lam_v": 1.58,
+    "lam_v": 1.59,
     "p1": 26,
     "px": 25,
     "p2": 49,
@@ -363,7 +258,7 @@
     "o25": 50,
     "o35": 28,
     "btts": 53,
-    "pc0_l": 21,
+    "pc0_l": 20,
     "pc0_v": 33
    },
    "h2h": {
@@ -509,11 +404,11 @@
    "local": "Coventry City",
    "visitante": "Brentford",
    "forma_local": [
+    "P",
     "G",
     "P",
     "P",
-    "E",
-    "P"
+    "E"
    ],
    "forma_visita": [
     "E",
@@ -525,11 +420,11 @@
    "cruces": [],
    "resumen": {
     "local": {
-     "n": 9,
-     "o25": 67,
-     "btts": 44,
-     "gf": 1.4,
-     "gc": 2.2,
+     "n": 8,
+     "o25": 62,
+     "btts": 38,
+     "gf": 1.5,
+     "gc": 2.1,
      "rem": 13.1,
      "rem_c": 15.0,
      "pta": 4.5,
@@ -564,17 +459,17 @@
     }
    },
    "modelo": {
-    "lam_l": 1.33,
-    "lam_v": 1.74,
-    "p1": 29,
+    "lam_l": 1.35,
+    "lam_v": 1.67,
+    "p1": 31,
     "px": 24,
-    "p2": 47,
-    "o15": 81,
-    "o25": 59,
-    "o35": 37,
-    "btts": 61,
-    "pc0_l": 18,
-    "pc0_v": 27
+    "p2": 45,
+    "o15": 80,
+    "o25": 58,
+    "o35": 36,
+    "btts": 60,
+    "pc0_l": 19,
+    "pc0_v": 26
    },
    "h2h": null
   },
@@ -758,13 +653,13 @@
     "lam_l": 1.65,
     "lam_v": 1.19,
     "p1": 48,
-    "px": 25,
-    "p2": 27,
+    "px": 24,
+    "p2": 28,
     "o15": 78,
     "o25": 54,
     "o35": 32,
     "btts": 56,
-    "pc0_l": 31,
+    "pc0_l": 30,
     "pc0_v": 19
    },
    "h2h": {
@@ -870,7 +765,7 @@
     }
    },
    "modelo": {
-    "lam_l": 1.41,
+    "lam_l": 1.4,
     "lam_v": 1.75,
     "p1": 31,
     "px": 23,
@@ -992,7 +887,7 @@
     "p2": 37,
     "o15": 82,
     "o25": 61,
-    "o35": 38,
+    "o35": 39,
     "btts": 63,
     "pc0_l": 21,
     "pc0_v": 20
@@ -1042,11 +937,11 @@
     "E"
    ],
    "forma_visita": [
+    "P",
     "G",
     "G",
     "E",
-    "P",
-    "G"
+    "P"
    ],
    "cruces": [],
    "resumen": {
@@ -1070,9 +965,9 @@
      "n_x": 26
     },
     "visita": {
-     "n": 46,
-     "o25": 65,
-     "btts": 61,
+     "n": 45,
+     "o25": 64,
+     "btts": 60,
      "gf": 1.6,
      "gc": 1.5,
      "rem": 12.6,
@@ -1090,14 +985,14 @@
     }
    },
    "modelo": {
-    "lam_l": 0.97,
-    "lam_v": 2.24,
+    "lam_l": 0.98,
+    "lam_v": 2.21,
     "p1": 15,
-    "px": 19,
-    "p2": 66,
+    "px": 20,
+    "p2": 65,
     "o15": 83,
     "o25": 62,
-    "o35": 40,
+    "o35": 39,
     "btts": 55,
     "pc0_l": 11,
     "pc0_v": 38
@@ -1204,7 +1099,7 @@
     "o25": 37,
     "o35": 17,
     "btts": 41,
-    "pc0_l": 46,
+    "pc0_l": 45,
     "pc0_v": 25
    },
    "h2h": {
@@ -1306,7 +1201,7 @@
     "px": 24,
     "p2": 24,
     "o15": 76,
-    "o25": 52,
+    "o25": 53,
     "o35": 30,
     "btts": 54,
     "pc0_l": 34,
@@ -1512,8 +1407,8 @@
    "modelo": {
     "lam_l": 1.9,
     "lam_v": 1.34,
-    "p1": 51,
-    "px": 22,
+    "p1": 50,
+    "px": 23,
     "p2": 27,
     "o15": 83,
     "o25": 63,
@@ -1748,11 +1643,11 @@
     "E"
    ],
    "forma_visita": [
+    "P",
     "G",
     "P",
     "P",
-    "E",
-    "P"
+    "E"
    ],
    "cruces": [],
    "resumen": {
@@ -1801,7 +1696,7 @@
     "p1": 69,
     "px": 19,
     "p2": 12,
-    "o15": 79,
+    "o15": 78,
     "o25": 55,
     "o35": 33,
     "btts": 47,
@@ -2090,7 +1985,7 @@
     "o15": 69,
     "o25": 43,
     "o35": 22,
-    "btts": 48,
+    "btts": 49,
     "pc0_l": 35,
     "pc0_v": 26
    },
@@ -2457,11 +2352,11 @@
    "local": "Chelsea",
    "visitante": "Newcastle",
    "forma_local": [
+    "P",
     "G",
     "G",
     "E",
-    "P",
-    "G"
+    "P"
    ],
    "forma_visita": [
     "G",
@@ -2514,8 +2409,8 @@
    "modelo": {
     "lam_l": 1.51,
     "lam_v": 1.24,
-    "p1": 44,
-    "px": 25,
+    "p1": 43,
+    "px": 26,
     "p2": 31,
     "o15": 76,
     "o25": 52,
@@ -2764,83 +2659,286 @@
      "n": 5
     }
    }
-  }
- ],
- "recientes": [
+  },
   {
-   "id": 560706,
-   "liga": "PL",
-   "fecha": "2026-12-27T14:00:00Z",
-   "local": "Coventry City",
-   "visitante": "Chelsea",
+   "id": 564801,
+   "liga": "PD",
+   "fecha": "2027-01-03T17:30:00Z",
+   "local": "Santander",
+   "visitante": "Athletic",
    "forma_local": [
-    "P",
+    "G",
     "G",
     "P",
-    "P",
-    "E"
+    "E",
+    "P"
    ],
    "forma_visita": [
+    "G",
+    "E",
+    "G",
+    "E",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 8,
+     "o25": 100,
+     "btts": 88,
+     "gf": 1.9,
+     "gc": 1.9,
+     "rem": 15.9,
+     "rem_c": 16.6,
+     "pta": 6.0,
+     "pta_c": 5.5,
+     "esq": 6.2,
+     "esq_c": 8.0,
+     "fal": 12.8,
+     "fal_c": 13.1,
+     "tar": 2.1,
+     "tar_c": 2.4,
+     "esq_t": 14.2,
+     "n_x": 8
+    },
+    "visita": {
+     "n": 46,
+     "o25": 43,
+     "btts": 52,
+     "gf": 1.2,
+     "gc": 1.4,
+     "rem": 12.3,
+     "rem_c": 11.4,
+     "pta": 3.8,
+     "pta_c": 4.5,
+     "esq": 5.3,
+     "esq_c": 4.5,
+     "fal": 12.9,
+     "fal_c": 11.1,
+     "tar": 1.9,
+     "tar_c": 1.9,
+     "esq_t": 9.8,
+     "n_x": 46
+    }
+   },
+   "modelo": {
+    "lam_l": 1.54,
+    "lam_v": 1.54,
+    "p1": 38,
+    "px": 24,
+    "p2": 38,
+    "o15": 81,
+    "o25": 59,
+    "o35": 37,
+    "btts": 62,
+    "pc0_l": 21,
+    "pc0_v": 21
+   },
+   "h2h": null
+  },
+  {
+   "id": 564802,
+   "liga": "PD",
+   "fecha": "2027-01-03T17:30:00Z",
+   "local": "Málaga",
+   "visitante": "Elche",
+   "forma_local": [
     "P",
-    "G",
-    "G",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   "forma_visita": [
+    "E",
+    "P",
+    "P",
     "E",
     "P"
    ],
    "cruces": [
     {
-     "mercado": "o25",
-     "titulo": "Más de 2.5 goles",
-     "nivel": "moderado",
-     "local_pct": 62,
+     "mercado": "btts",
+     "titulo": "Ambos anotan",
+     "nivel": "fuerte",
+     "local_pct": 75,
      "local_n": 8,
-     "visita_pct": 64,
-     "visita_n": 45,
-     "cumplido": true
+     "visita_pct": 75,
+     "visita_n": 28
     }
    ],
    "resumen": {
     "local": {
      "n": 8,
      "o25": 62,
-     "btts": 38,
-     "gf": 1.5,
-     "gc": 2.1,
-     "rem": 13.1,
+     "btts": 75,
+     "gf": 1.1,
+     "gc": 2.8,
+     "rem": 12.6,
      "rem_c": 15.0,
-     "pta": 4.5,
-     "pta_c": 4.4,
-     "esq": 4.1,
-     "esq_c": 5.0,
-     "fal": 9.9,
-     "fal_c": 11.2,
-     "tar": 0.9,
-     "tar_c": 1.9,
-     "esq_t": 9.1,
+     "pta": 4.2,
+     "pta_c": 6.8,
+     "esq": 5.8,
+     "esq_c": 4.5,
+     "fal": 12.1,
+     "fal_c": 9.2,
+     "tar": 2.6,
+     "tar_c": 2.2,
+     "esq_t": 10.2,
      "n_x": 8
     },
     "visita": {
-     "n": 45,
-     "o25": 64,
-     "btts": 60,
-     "gf": 1.6,
-     "gc": 1.5,
-     "rem": 12.6,
-     "rem_c": 11.4,
-     "pta": 4.6,
-     "pta_c": 4.6,
-     "esq": 5.5,
-     "esq_c": 4.5,
-     "fal": 11.4,
-     "fal_c": 12.4,
-     "tar": 2.6,
-     "tar_c": 2.4,
-     "esq_t": 10.0,
-     "n_x": 45
+     "n": 28,
+     "o25": 54,
+     "btts": 75,
+     "gf": 1.1,
+     "gc": 1.8,
+     "rem": 8.8,
+     "rem_c": 15.4,
+     "pta": 3.3,
+     "pta_c": 5.1,
+     "esq": 3.4,
+     "esq_c": 5.2,
+     "fal": 12.9,
+     "fal_c": 15.2,
+     "tar": 2.2,
+     "tar_c": 2.2,
+     "esq_t": 8.5,
+     "n_x": 28
     }
    },
-   "marcador": "1-3"
+   "modelo": {
+    "lam_l": 1.49,
+    "lam_v": 1.74,
+    "p1": 33,
+    "px": 23,
+    "p2": 44,
+    "o15": 83,
+    "o25": 63,
+    "o35": 41,
+    "btts": 64,
+    "pc0_l": 18,
+    "pc0_v": 22
+   },
+   "h2h": null
   },
+  {
+   "id": 564804,
+   "liga": "PD",
+   "fecha": "2027-01-03T20:00:00Z",
+   "local": "Celta",
+   "visitante": "Deportivo",
+   "forma_local": [
+    "P",
+    "P",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "P",
+    "G",
+    "E",
+    "P"
+   ],
+   "cruces": [
+    {
+     "mercado": "btts",
+     "titulo": "Ambos anotan",
+     "nivel": "moderado",
+     "local_pct": 60,
+     "local_n": 47,
+     "visita_pct": 75,
+     "visita_n": 8
+    }
+   ],
+   "resumen": {
+    "local": {
+     "n": 47,
+     "o25": 51,
+     "btts": 60,
+     "gf": 1.5,
+     "gc": 1.3,
+     "rem": 11.9,
+     "rem_c": 11.0,
+     "pta": 4.7,
+     "pta_c": 3.7,
+     "esq": 4.3,
+     "esq_c": 3.9,
+     "fal": 11.3,
+     "fal_c": 12.5,
+     "tar": 1.7,
+     "tar_c": 2.3,
+     "esq_t": 8.2,
+     "n_x": 47
+    },
+    "visita": {
+     "n": 8,
+     "o25": 50,
+     "btts": 75,
+     "gf": 1.2,
+     "gc": 1.5,
+     "rem": 10.6,
+     "rem_c": 16.2,
+     "pta": 3.8,
+     "pta_c": 4.6,
+     "esq": 5.5,
+     "esq_c": 6.4,
+     "fal": 11.1,
+     "fal_c": 14.0,
+     "tar": 2.6,
+     "tar_c": 2.5,
+     "esq_t": 11.9,
+     "n_x": 8
+    }
+   },
+   "modelo": {
+    "lam_l": 1.5,
+    "lam_v": 1.27,
+    "p1": 43,
+    "px": 25,
+    "p2": 32,
+    "o15": 76,
+    "o25": 52,
+    "o35": 30,
+    "btts": 56,
+    "pc0_l": 28,
+    "pc0_v": 22
+   },
+   "h2h": {
+    "todos": {
+     "vl": 1,
+     "e": 1,
+     "vv": 0,
+     "gl": 4,
+     "gv": 2,
+     "o15": 2,
+     "o25": 1,
+     "o35": 1,
+     "btts": 2,
+     "pc0_l": 0,
+     "pc0_v": 0,
+     "n": 2
+    },
+    "ult5": {
+     "vl": 1,
+     "e": 1,
+     "vv": 0,
+     "gl": 4,
+     "gv": 2,
+     "o15": 2,
+     "o25": 1,
+     "o35": 1,
+     "btts": 2,
+     "pc0_l": 0,
+     "pc0_v": 0,
+     "n": 2
+    }
+   }
+  }
+ ],
+ "recientes": [
   {
    "id": 560707,
    "liga": "PL",
@@ -3439,195 +3537,6 @@
     }
    },
    "marcador": "2-1"
-  },
-  {
-   "id": 564796,
-   "liga": "PD",
-   "fecha": "2026-12-20T20:00:00Z",
-   "local": "Deportivo",
-   "visitante": "Real Madrid",
-   "forma_local": [
-    "E",
-    "P",
-    "P",
-    "G",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "G",
-    "E",
-    "G",
-    "G"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 8,
-     "o25": 38,
-     "btts": 88,
-     "gf": 1.2,
-     "gc": 1.5,
-     "rem": 11.4,
-     "rem_c": 14.3,
-     "pta": 4.7,
-     "pta_c": 5.3,
-     "esq": 4.8,
-     "esq_c": 5.4,
-     "fal": 12.4,
-     "fal_c": 11.0,
-     "tar": 1.6,
-     "tar_c": 2.1,
-     "esq_t": 10.2,
-     "n_x": 9
-    },
-    "visita": {
-     "n": 47,
-     "o25": 57,
-     "btts": 55,
-     "gf": 1.8,
-     "gc": 1.0,
-     "rem": 15.2,
-     "rem_c": 11.6,
-     "pta": 5.7,
-     "pta_c": 3.9,
-     "esq": 5.5,
-     "esq_c": 4.5,
-     "fal": 9.5,
-     "fal_c": 15.3,
-     "tar": 1.8,
-     "tar_c": 2.8,
-     "esq_t": 9.9,
-     "n_x": 48
-    }
-   },
-   "marcador": "0-3"
-  },
-  {
-   "id": 564789,
-   "liga": "PD",
-   "fecha": "2026-12-20T17:30:00Z",
-   "local": "Getafe",
-   "visitante": "Levante",
-   "forma_local": [
-    "P",
-    "P",
-    "E",
-    "P",
-    "P"
-   ],
-   "forma_visita": [
-    "E",
-    "E",
-    "P",
-    "P",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 46,
-     "o25": 26,
-     "btts": 41,
-     "gf": 0.9,
-     "gc": 1.0,
-     "rem": 11.2,
-     "rem_c": 9.6,
-     "pta": 3.2,
-     "pta_c": 3.4,
-     "esq": 4.0,
-     "esq_c": 3.8,
-     "fal": 14.8,
-     "fal_c": 14.7,
-     "tar": 2.7,
-     "tar_c": 2.6,
-     "esq_t": 7.9,
-     "n_x": 47
-    },
-    "visita": {
-     "n": 27,
-     "o25": 48,
-     "btts": 48,
-     "gf": 0.9,
-     "gc": 1.6,
-     "rem": 9.7,
-     "rem_c": 16.6,
-     "pta": 3.1,
-     "pta_c": 5.5,
-     "esq": 3.2,
-     "esq_c": 6.5,
-     "fal": 11.6,
-     "fal_c": 12.4,
-     "tar": 2.0,
-     "tar_c": 2.3,
-     "esq_t": 9.7,
-     "n_x": 28
-    }
-   },
-   "marcador": "1-0"
-  },
-  {
-   "id": 564790,
-   "liga": "PD",
-   "fecha": "2026-12-20T17:30:00Z",
-   "local": "Alavés",
-   "visitante": "Elche",
-   "forma_local": [
-    "E",
-    "G",
-    "G",
-    "E",
-    "E"
-   ],
-   "forma_visita": [
-    "P",
-    "E",
-    "P",
-    "P",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 46,
-     "o25": 41,
-     "btts": 54,
-     "gf": 1.2,
-     "gc": 1.1,
-     "rem": 12.4,
-     "rem_c": 10.6,
-     "pta": 4.2,
-     "pta_c": 3.6,
-     "esq": 5.8,
-     "esq_c": 4.5,
-     "fal": 14.8,
-     "fal_c": 13.3,
-     "tar": 2.4,
-     "tar_c": 2.7,
-     "esq_t": 10.3,
-     "n_x": 47
-    },
-    "visita": {
-     "n": 27,
-     "o25": 56,
-     "btts": 78,
-     "gf": 1.1,
-     "gc": 1.7,
-     "rem": 8.8,
-     "rem_c": 15.4,
-     "pta": 3.3,
-     "pta_c": 5.1,
-     "esq": 3.4,
-     "esq_c": 5.2,
-     "fal": 12.9,
-     "fal_c": 15.2,
-     "tar": 2.2,
-     "tar_c": 2.2,
-     "esq_t": 8.5,
-     "n_x": 28
-    }
-   },
-   "marcador": "2-0"
   }
  ]
 }
