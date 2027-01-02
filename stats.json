@@ -243,6 +243,14 @@
    "racha_btts": 0
   },
   {
+   "equipo": "Leeds United FC",
+   "partidos": 57,
+   "pct_over25": 51,
+   "pct_btts": 53,
+   "racha_over25": 2,
+   "racha_btts": 1
+  },
+  {
    "equipo": "Coventry City FC",
    "partidos": 18,
    "pct_over25": 67,
@@ -273,6 +281,14 @@
    "pct_btts": 53,
    "racha_over25": 1,
    "racha_btts": 8
+  },
+  {
+   "equipo": "Everton FC",
+   "partidos": 95,
+   "pct_over25": 42,
+   "pct_btts": 47,
+   "racha_over25": 1,
+   "racha_btts": 1
   },
   {
    "equipo": "Southampton FC",
@@ -307,14 +323,6 @@
    "racha_btts": 1
   },
   {
-   "equipo": "Leeds United FC",
-   "partidos": 56,
-   "pct_over25": 50,
-   "pct_btts": 52,
-   "racha_over25": 1,
-   "racha_btts": 0
-  },
-  {
    "equipo": "Hull City AFC",
    "partidos": 18,
    "pct_over25": 39,
@@ -337,14 +345,6 @@
    "pct_btts": 53,
    "racha_over25": 0,
    "racha_btts": 2
-  },
-  {
-   "equipo": "Everton FC",
-   "partidos": 94,
-   "pct_over25": 41,
-   "pct_btts": 47,
-   "racha_over25": 0,
-   "racha_btts": 0
   },
   {
    "equipo": "Brighton & Hove Albion FC",

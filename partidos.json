@@ -1,116 +1,11 @@
 {
- "generado": "2027-01-01T18:45+00:00",
+ "generado": "2027-01-02T03:16+00:00",
  "ligas": {
   "PL": "Premier League",
   "PD": "La Liga",
   "CL": "Champions League"
  },
  "proximos": [
-  {
-   "id": 560724,
-   "liga": "PL",
-   "fecha": "2027-01-01T20:00:00Z",
-   "local": "Leeds United",
-   "visitante": "Everton",
-   "forma_local": [
-    "G",
-    "E",
-    "G",
-    "P",
-    "G"
-   ],
-   "forma_visita": [
-    "E",
-    "P",
-    "P",
-    "P",
-    "E"
-   ],
-   "cruces": [],
-   "resumen": {
-    "local": {
-     "n": 27,
-     "o25": 56,
-     "btts": 52,
-     "gf": 1.6,
-     "gc": 0.9,
-     "rem": 14.3,
-     "rem_c": 10.7,
-     "pta": 4.4,
-     "pta_c": 3.5,
-     "esq": 5.4,
-     "esq_c": 4.0,
-     "fal": 10.2,
-     "fal_c": 11.7,
-     "tar": 1.6,
-     "tar_c": 2.1,
-     "esq_t": 9.3,
-     "n_x": 27
-    },
-    "visita": {
-     "n": 47,
-     "o25": 36,
-     "btts": 45,
-     "gf": 0.9,
-     "gc": 1.3,
-     "rem": 10.3,
-     "rem_c": 15.6,
-     "pta": 3.5,
-     "pta_c": 4.6,
-     "esq": 4.0,
-     "esq_c": 6.2,
-     "fal": 10.9,
-     "fal_c": 10.8,
-     "tar": 2.1,
-     "tar_c": 1.4,
-     "esq_t": 10.2,
-     "n_x": 47
-    }
-   },
-   "modelo": {
-    "lam_l": 1.37,
-    "lam_v": 0.78,
-    "p1": 51,
-    "px": 28,
-    "p2": 21,
-    "o15": 63,
-    "o25": 37,
-    "o35": 17,
-    "btts": 41,
-    "pc0_l": 46,
-    "pc0_v": 25
-   },
-   "h2h": {
-    "todos": {
-     "vl": 2,
-     "e": 3,
-     "vv": 3,
-     "gl": 7,
-     "gv": 10,
-     "o15": 5,
-     "o25": 3,
-     "o35": 1,
-     "btts": 4,
-     "pc0_l": 2,
-     "pc0_v": 2,
-     "n": 8
-    },
-    "ult5": {
-     "vl": 1,
-     "e": 2,
-     "vv": 2,
-     "gl": 3,
-     "gv": 6,
-     "o15": 3,
-     "o25": 1,
-     "o35": 0,
-     "btts": 2,
-     "pc0_l": 1,
-     "pc0_v": 2,
-     "n": 5
-    }
-   }
-  },
   {
    "id": 560730,
    "liga": "PL",
@@ -494,7 +389,7 @@
     "px": 15,
     "p2": 9,
     "o15": 85,
-    "o25": 66,
+    "o25": 65,
     "o35": 44,
     "btts": 50,
     "pc0_l": 46,
@@ -2092,7 +1987,7 @@
     }
    },
    "modelo": {
-    "lam_l": 1.76,
+    "lam_l": 1.75,
     "lam_v": 0.87,
     "p1": 58,
     "px": 24,
@@ -2362,11 +2257,11 @@
    "local": "Everton",
    "visitante": "Aston Villa",
    "forma_local": [
+    "P",
+    "P",
+    "P",
     "E",
-    "P",
-    "P",
-    "P",
-    "E"
+    "P"
    ],
    "forma_visita": [
     "E",
@@ -2897,10 +2792,10 @@
    "local": "Leeds United",
    "visitante": "Man City",
    "forma_local": [
-    "G",
     "E",
     "G",
     "P",
+    "G",
     "G"
    ],
    "forma_visita": [
@@ -2913,10 +2808,10 @@
    "cruces": [],
    "resumen": {
     "local": {
-     "n": 27,
-     "o25": 56,
-     "btts": 52,
-     "gf": 1.6,
+     "n": 28,
+     "o25": 57,
+     "btts": 54,
+     "gf": 1.7,
      "gc": 0.9,
      "rem": 14.3,
      "rem_c": 10.7,
@@ -2952,17 +2847,17 @@
     }
    },
    "modelo": {
-    "lam_l": 1.24,
+    "lam_l": 1.27,
     "lam_v": 1.22,
-    "p1": 37,
+    "p1": 38,
     "px": 27,
-    "p2": 36,
+    "p2": 35,
     "o15": 71,
     "o25": 45,
     "o35": 24,
-    "btts": 50,
+    "btts": 51,
     "pc0_l": 29,
-    "pc0_v": 29
+    "pc0_v": 28
    },
    "h2h": {
     "todos": {
@@ -3099,9 +2994,177 @@
      "n": 5
     }
    }
+  },
+  {
+   "id": 564809,
+   "liga": "PD",
+   "fecha": "2027-01-08T20:00:00Z",
+   "local": "Elche",
+   "visitante": "Getafe",
+   "forma_local": [
+    "E",
+    "P",
+    "P",
+    "E",
+    "P"
+   ],
+   "forma_visita": [
+    "P",
+    "E",
+    "P",
+    "P",
+    "G"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 27,
+     "o25": 52,
+     "btts": 52,
+     "gf": 1.3,
+     "gc": 1.3,
+     "rem": 13.3,
+     "rem_c": 12.6,
+     "pta": 4.4,
+     "pta_c": 4.3,
+     "esq": 4.9,
+     "esq_c": 3.5,
+     "fal": 13.6,
+     "fal_c": 13.8,
+     "tar": 2.2,
+     "tar_c": 2.2,
+     "esq_t": 8.4,
+     "n_x": 27
+    },
+    "visita": {
+     "n": 46,
+     "o25": 37,
+     "btts": 26,
+     "gf": 0.7,
+     "gc": 1.3,
+     "rem": 9.8,
+     "rem_c": 12.5,
+     "pta": 2.8,
+     "pta_c": 4.5,
+     "esq": 4.1,
+     "esq_c": 5.1,
+     "fal": 15.9,
+     "fal_c": 13.1,
+     "tar": 3.2,
+     "tar_c": 2.3,
+     "esq_t": 9.2,
+     "n_x": 46
+    }
+   },
+   "modelo": {
+    "lam_l": 1.18,
+    "lam_v": 0.87,
+    "p1": 43,
+    "px": 30,
+    "p2": 27,
+    "o15": 61,
+    "o25": 34,
+    "o35": 15,
+    "btts": 40,
+    "pc0_l": 42,
+    "pc0_v": 31
+   },
+   "h2h": {
+    "todos": {
+     "vl": 3,
+     "e": 2,
+     "vv": 3,
+     "gl": 8,
+     "gv": 8,
+     "o15": 4,
+     "o25": 2,
+     "o35": 2,
+     "btts": 4,
+     "pc0_l": 2,
+     "pc0_v": 2,
+     "n": 8
+    },
+    "ult5": {
+     "vl": 2,
+     "e": 1,
+     "vv": 2,
+     "gl": 5,
+     "gv": 4,
+     "o15": 2,
+     "o25": 1,
+     "o35": 1,
+     "btts": 2,
+     "pc0_l": 1,
+     "pc0_v": 2,
+     "n": 5
+    }
+   }
   }
  ],
  "recientes": [
+  {
+   "id": 560724,
+   "liga": "PL",
+   "fecha": "2027-01-01T20:00:00Z",
+   "local": "Leeds United",
+   "visitante": "Everton",
+   "forma_local": [
+    "G",
+    "E",
+    "G",
+    "P",
+    "G"
+   ],
+   "forma_visita": [
+    "E",
+    "P",
+    "P",
+    "P",
+    "E"
+   ],
+   "cruces": [],
+   "resumen": {
+    "local": {
+     "n": 27,
+     "o25": 56,
+     "btts": 52,
+     "gf": 1.6,
+     "gc": 0.9,
+     "rem": 14.3,
+     "rem_c": 10.7,
+     "pta": 4.4,
+     "pta_c": 3.5,
+     "esq": 5.4,
+     "esq_c": 4.0,
+     "fal": 10.2,
+     "fal_c": 11.7,
+     "tar": 1.6,
+     "tar_c": 2.1,
+     "esq_t": 9.3,
+     "n_x": 27
+    },
+    "visita": {
+     "n": 47,
+     "o25": 36,
+     "btts": 45,
+     "gf": 0.9,
+     "gc": 1.3,
+     "rem": 10.3,
+     "rem_c": 15.6,
+     "pta": 3.5,
+     "pta_c": 4.6,
+     "esq": 4.0,
+     "esq_c": 6.2,
+     "fal": 10.9,
+     "fal_c": 10.8,
+     "tar": 2.1,
+     "tar_c": 1.4,
+     "esq_t": 10.2,
+     "n_x": 47
+    }
+   },
+   "marcador": "3-1"
+  },
   {
    "id": 560714,
    "liga": "PL",
